@@ -322,6 +322,57 @@
     }
     .t-body strong { color: var(--ink); }
     .sub-note { font-size: 13.5px; color: var(--muted); margin-top: 4px; }
+    /* 步驟細項可收合下拉選單 */
+    details.step-detail {
+      margin-top: 7px;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      background: rgba(56, 189, 248, 0.05);
+      overflow: hidden;
+      transition: border-color 0.2s, background 0.2s;
+    }
+    details.step-detail[open] {
+      border-color: var(--ocean);
+      background: rgba(56, 189, 248, 0.08);
+    }
+    details.step-detail > summary {
+      list-style: none;
+      cursor: pointer;
+      padding: 7px 12px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--ocean);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      user-select: none;
+    }
+    details.step-detail > summary::-webkit-details-marker { display: none; }
+    details.step-detail > summary::before {
+      content: "▸";
+      display: inline-block;
+      font-size: 13px;
+      transition: transform 0.2s ease;
+    }
+    details.step-detail[open] > summary::before { transform: rotate(90deg); }
+    details.step-detail .step-detail-body {
+      padding: 8px 14px 11px;
+      border-top: 1px dashed var(--line);
+      font-size: 13.5px;
+      color: var(--muted);
+      line-height: 1.65;
+    }
+    .timeline details.step-detail .step-detail-body ul {
+      margin: 4px 0 0;
+      padding-left: 18px;
+      list-style: disc;
+    }
+    .timeline details.step-detail .step-detail-body li {
+      display: list-item;
+      border: none;
+      padding: 0;
+      margin-bottom: 6px;
+    }
     .map-box {
       height: 360px;
       width: 100%;
@@ -636,9 +687,24 @@
         <span class="badge b-mint">已訂房 ✅ 龍神ホテル浮島那覇</span>
       </div>
       <ul class="timeline">
+        <li><div class="t-time">07:00–09:45</div><div class="t-body"><strong>高雄自宅搭 Uber → 小港機場報到登機（虎航 IT288｜09:45 起飛）</strong>
+          <details class="step-detail">
+            <summary>點此展開：出發清點、搭 Uber、報到安檢與登機完整流程</summary>
+            <div class="step-detail-body">
+              <ul>
+                <li><strong>06:15–06:50｜起床清點</strong>：複查 4 樣必帶（<strong>護照正本、日幣 ¥81,000＋ICOCA、信用卡、手機＋行動電源</strong>）。託運每人 20kg；手提每人 ≤10kg；<strong>小米 17、DJI Action 4 與所有電池／行動電源（每人 ≤2 顆、≤100Wh）一律放隨身背包</strong>，機上全程禁放頭頂置物櫃且禁用禁充。</li>
+                <li><strong>07:00｜搭 Uber 出發</strong>：從<strong>高雄自宅（三民區）</strong>直接叫 Uber 前往高雄小港機場（避開週一 07:30 後上班尖峰，車程約 25–35 分、約 NT$350–420）。</li>
+                <li><strong>07:30｜抵小港機場國際線 3F 辦報到</strong>：虎航 IT288 <strong>07:15 開櫃、09:00 準時關櫃</strong>；掛 2 件 20kg 託運行李、領登機證（託運過 X 光機後於櫃檯旁稍等 3–5 分確認沒被廣播叫名再離開）。</li>
+                <li><strong>08:15｜隨身安檢 ＆ 自動通關出境</strong>：過安檢前先清空水壺（禁區內有飲水機），走 e-Gate 約 10–15 分進候機室。</li>
+                <li><strong>08:30–09:10｜候機室早餐 ＆ 手機準備</strong>：吃早餐補水（虎航無免費餐水），確認 Visit Japan Web QR Code 與龍神飯店地址已存相簿。</li>
+                <li><strong>09:15｜開始登機（座位 9A / 9B）</strong>→ <strong>09:45 準時起飛</strong>。</li>
+              </ul>
+            </div>
+          </details>
+        </div></li>
         <li><div class="t-time">12:30</div><div class="t-body"><strong>抵達那霸機場</strong>，出關領行李與走至單軌站預留 60–75 分鐘緩衝。</div></li>
         <li><div class="t-time">13:45</div><div class="t-body"><strong>搭單軌電車（ゆいレール）進市區</strong>：那霸機場站 → <a href="https://maps.google.com/?q=県庁前駅+沖縄" target="_blank">縣廳前站</a>（13 分、¥290，步行約 8 分至飯店）或 <a href="https://maps.google.com/?q=美栄橋駅" target="_blank">美榮橋站</a>（14 分、¥320）。</div></li>
-        <li><div class="t-time">14:30</div><div class="t-body"><strong>抵達 <a href="https://maps.google.com/?q=龍神ホテル浮島那覇" target="_blank">龍神ホテル浮島那覇</a>寄放行李</strong>（已於訂單備註詢問提前寄放）。</div></li>
+        <li><div class="t-time">14:30</div><div class="t-body"><strong>抵達 <a href="https://maps.google.com/?q=龍神ホテル浮島那覇" target="_blank">龍神ホテル浮島那覇</a>寄放行李</strong>（飯店已回信確認 1F 櫃檯免費寄放 ✅）。</div></li>
         <li><div class="t-time">14:45</div><div class="t-body"><strong>午餐（全天營業不撲空）</strong>：避開 14:00 易打烊的花笠食堂，改吃 <a href="https://maps.google.com/?q=第一牧志公設市場" target="_blank">第一牧志公設市場 2F 食堂</a>、<a href="https://maps.google.com/?q=ポークたまごおにぎり本店+牧志市場店" target="_blank">豬肉蛋飯糰（牧志市場本店）</a> 或 <a href="https://maps.google.com/?q=暖暮拉麵+那霸牧志店" target="_blank">暖暮拉麵 牧志店</a>。</div></li>
         <li><div class="t-time">15:30</div><div class="t-body"><strong>辦理入住、稍作休息</strong>。</div></li>
         <li><div class="t-time">16:00</div><div class="t-body"><strong>前往 <a href="https://maps.google.com/?q=波上宮" target="_blank">波上宮</a></strong>（牧志步行需 35–45 分，建議用 DiDi 叫車 ¥800–1,000；2 月中約 18:25 日落，此時為午後海景散步，要趕 17:15 排晚餐務必叫車）。</div></li>
