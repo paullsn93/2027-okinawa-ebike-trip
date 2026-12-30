@@ -421,7 +421,9 @@
     .btn-outline { background: transparent; color: var(--ocean); border: 1px solid var(--ocean); }
     .btn-outline:hover { background: var(--ocean-soft); text-decoration: none; }
     table { width: 100%; border-collapse: separate; border-spacing: 0; font-size: 14px; overflow: hidden; border-radius: 12px; border: 1px solid var(--line); }
-    th, td { padding: 11px 14px; border-bottom: 1px solid var(--line); text-align: left; }
+    th, td { padding: 11px 14px; border-bottom: 1px solid var(--line); border-right: 1px solid var(--line); text-align: left; vertical-align: top; }
+    th:last-child, td:last-child { border-right: none; }
+    th:first-child, td:first-child { white-space: nowrap; }
     tr:last-child td { border-bottom: none; }
     tbody tr:hover { background: var(--row-hover); }
     th { background: var(--th-bg); font-weight: 700; color: var(--ink); }
@@ -592,9 +594,6 @@
 
 <header class="hero">
   <div class="container">
-    <div class="hero-top">
-      <div class="hero-badge">✦ v3 交叉健檢定案版 · 實測班表＋校正里程＋護眼雙主題＋全套導航與叫車攻略</div>
-    </div>
     <h1>沖繩八天七夜規劃（2027/02/15–02/22）</h1>
     <p>高雄出發 · 兩人不自駕 · 700C 電動跨界車 × 2 天（約 30–35 km）· 北部住 1 晚 · 避開 2/21 沖繩馬拉松賽道</p>
     <div class="stats">
