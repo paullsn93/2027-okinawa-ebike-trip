@@ -372,6 +372,11 @@
       border: none;
       padding: 0;
       margin-bottom: 6px;
+      position: static;
+    }
+    .timeline details.step-detail .step-detail-body li::before {
+      content: none !important;
+      display: none !important;
     }
     .map-box {
       height: 360px;
@@ -682,7 +687,7 @@
       <div class="day-header">
         <div>
           <h3 class="day-title">D1 · 2/15（一）抵達那霸 · 國際通 · 波上宮</h3>
-          <div class="day-meta">已開票 IT288（09:45 高雄 → 12:30 那霸｜座位 9A/9B｜每人 20kg 託運）｜單軌：機場 → 縣廳前 13 分 ¥290（或美榮橋 14 分 ¥320）</div>
+          <div class="day-meta">已開票 IT288（09:45 高雄 → 12:30 那霸｜座位 9A/9B｜每人 20kg 託運）｜單軌：機場 → 縣廳前 13 分 ¥290</div>
         </div>
         <span class="badge b-mint">已訂房 ✅ 龍神ホテル浮島那覇</span>
       </div>
@@ -702,17 +707,70 @@
             </div>
           </details>
         </div></li>
-        <li><div class="t-time">12:30</div><div class="t-body"><strong>抵達那霸機場</strong>，出關領行李與走至單軌站預留 60–75 分鐘緩衝。</div></li>
-        <li><div class="t-time">13:45</div><div class="t-body"><strong>搭單軌電車（ゆいレール）進市區</strong>：那霸機場站 → <a href="https://maps.google.com/?q=県庁前駅+沖縄" target="_blank">縣廳前站</a>（13 分、¥290，步行約 8 分至飯店）或 <a href="https://maps.google.com/?q=美栄橋駅" target="_blank">美榮橋站</a>（14 分、¥320）。</div></li>
-        <li><div class="t-time">14:30</div><div class="t-body"><strong>抵達 <a href="https://maps.google.com/?q=龍神ホテル浮島那覇" target="_blank">龍神ホテル浮島那覇</a>寄放行李</strong>（飯店已回信確認 1F 櫃檯免費寄放 ✅）。</div></li>
-        <li><div class="t-time">14:45</div><div class="t-body"><strong>午餐（全天營業不撲空）</strong>：避開 14:00 易打烊的花笠食堂，改吃 <a href="https://maps.google.com/?q=第一牧志公設市場" target="_blank">第一牧志公設市場 2F 食堂</a>、<a href="https://maps.google.com/?q=ポークたまごおにぎり本店+牧志市場店" target="_blank">豬肉蛋飯糰（牧志市場本店）</a> 或 <a href="https://maps.google.com/?q=暖暮拉麵+那霸牧志店" target="_blank">暖暮拉麵 牧志店</a>。</div></li>
-        <li><div class="t-time">15:30</div><div class="t-body"><strong>辦理入住、稍作休息</strong>。</div></li>
-        <li><div class="t-time">16:00</div><div class="t-body"><strong>前往 <a href="https://maps.google.com/?q=波上宮" target="_blank">波上宮</a></strong>（牧志步行需 35–45 分，建議用 DiDi 叫車 ¥800–1,000；2 月中約 18:25 日落，此時為午後海景散步，要趕 17:15 排晚餐務必叫車）。</div></li>
-        <li><div class="t-time">17:15–18:00</div><div class="t-body"><strong>晚餐三選一（國際通周邊）</strong>：
+        <li><div class="t-time">12:30–13:45</div><div class="t-body"><strong>抵達那霸機場（國際線）→ 步行至那霸機場單軌站</strong>（出關領行李＋步行預留 60–75 分）
+          <details class="step-detail">
+            <summary>點此展開：國際線出關 → 單軌站指標路線（全程室內有繁中標示）</summary>
+            <div class="step-detail-body">
+              <ul>
+                <li><strong>全程指標極清楚</strong>：認明 <strong>「ゆいレール / Yui Rail / 單軌電車」</strong> 標示（含繁體中文與電車圖示）。</li>
+                <li><strong>動線（約 8–10 分鐘，全室內有電梯免淋雨）</strong>：國際線 1F 入境大廳出來 → 搭電梯／手扶梯上 <strong>2F</strong> → 沿室內連通道直走經過際內連結航廈進<strong>國內線航廈 2F</strong> → 穿過大廳往左前方遮雨空橋出去，直達「那霸機場單軌站」。</li>
+                <li><strong>刷卡過閘提醒</strong>：ICOCA 走一般藍色／橘色感應區；若用感應信用卡須走有 <strong>Visa / Mastercard 感應貼紙的專用閘門</strong>（那霸機場站也可順手在超商破開 1 張萬元鈔）。</li>
+              </ul>
+            </div>
+          </details>
+        </div></li>
+        <li><div class="t-time">13:45–14:30</div><div class="t-body"><strong>搭單軌電車（13 分、¥290）→ 縣廳前站 → 步行 12–14 分抵 <a href="https://maps.google.com/?q=龍神ホテル浮島那覇" target="_blank">龍神ホテル浮島那覇</a> 寄行李</strong>（飯店已回信確認 1F 櫃檯免費寄放 ✅）
           <div class="sub-note">
-            • 想吃 <a href="https://maps.google.com/?q=ゆうなんぎい" target="_blank">ゆうなんぎい</a>（1970 老店，17:30 開門不能訂位）：<strong>務必 17:15 到現場排隊</strong>，否則 18:00 後常排 40–60 分。<br/>
-            • 若波上宮逛較晚，直接選可預約的 <a href="https://maps.google.com/?q=あんがま+国際通り" target="_blank">あんがま</a>（島唄表演）或 <a href="https://maps.google.com/?q=首里天楼" target="_blank">首里天樓</a>（琉球料理＋舞踊）。
+            📍 <a href="https://maps.app.goo.gl/1cJegYhkeAtybyg79" target="_blank">單軌導航：那霸機場 → 縣廳前（13 分）↗</a> ｜ 📍 <a href="https://www.google.com/maps/dir/?api=1&origin=県庁前駅+沖縄&destination=龍神ホテル浮島那覇&travelmode=walking" target="_blank">步行導航：縣廳前站 → 龍神飯店（約 800m / 12–14 分，沿國際通平路好推行李）↗</a>
           </div>
+        </div></li>
+        <li><div class="t-time">14:45</div><div class="t-body"><strong>午餐（龍神飯店步行 3–5 分內，全天營業不撲空）</strong>：
+          <div class="sub-note">
+            • <strong>首推（坐著吃最舒服）</strong>：<a href="https://www.google.com/maps/dir/?api=1&origin=龍神ホテル浮島那覇&destination=第一牧志公設市場&travelmode=walking" target="_blank">第一牧志公設市場 2F 食堂（步 4–5 分 ↗）</a><br/>
+            • <strong>輕食名店</strong>：<a href="https://www.google.com/maps/dir/?api=1&origin=龍神ホテル浮島那覇&destination=ポーたま+牧志市場店&travelmode=walking" target="_blank">ポーたま 牧志市場本店（豬肉蛋飯糰，步 3–4 分 ↗）</a>（<em>認明「ポーたま 牧志市場店」，非 ChouChou</em>）
+          </div>
+          <details class="step-detail">
+            <summary>點此展開：兒子清單超近備用午餐＆點心（全在飯店步行 2–4 分內）</summary>
+            <div class="step-detail-body">
+              <ul>
+                <li><strong><a href="https://www.google.com/maps/dir/?api=1&origin=龍神ホテル浮島那覇&destination=とんかつ小やじ那覇店&travelmode=walking" target="_blank">とんかつ小やじ那覇店（日式炸豬排 4.6★｜步 3–4 分 ↗）</a></strong>：¥1,000–2,000，就在牧志市場旁。</li>
+                <li><strong><a href="https://www.google.com/maps/dir/?api=1&origin=龍神ホテル浮島那覇&destination=Ramen+Paradise+Maruko&travelmode=walking" target="_blank">Ramen Paradise Maruko（拉麵 4.8★｜步 4 分 ↗）</a></strong>：就在市場旁，比暖暮拉麵近一倍且超高分！</li>
+                <li><strong><a href="https://www.google.com/maps/dir/?api=1&origin=龍神ホテル浮島那覇&destination=福助の玉子焼き+市場本通り店&travelmode=walking" target="_blank">福助玉子燒（4.5★｜步 3–4 分 ↗）</a></strong> ／ <strong><a href="https://www.google.com/maps/dir/?api=1&origin=龍神ホテル浮島那覇&destination=抹茶カフェ+SUGURI&travelmode=walking" target="_blank">抹茶カフェ SUGURI（4.7★｜步 2–3 分 ↗）</a></strong>（散步點心）。</li>
+              </ul>
+            </div>
+          </details>
+        </div></li>
+        <li><div class="t-time">15:30</div><div class="t-body"><strong>回飯店辦理入住（15:00 起可進房）、放行李稍作休息</strong>。</div></li>
+        <li><div class="t-time">16:00</div><div class="t-body"><strong>前往 <a href="https://maps.app.goo.gl/xuUrffS1bh1DK54g6" target="_blank">波上宮 ＆ 波之上海灘（1.9 km 導航 ↗）</a></strong>（<strong>⚠️ 御守／御朱印授與所 17:00 關門</strong>，若要買御守務必 16:15 前抵達；2 月中日落約 18:25）
+          <details class="step-detail">
+            <summary>點此展開：交通雙方案（CYCY 共享電輔車 8–10 分 vs DiDi 叫車）</summary>
+            <div class="step-detail-body">
+              <ul>
+                <li><strong>方案 A｜CYCY（HELLO CYCLING 共享電輔車，推薦！）</strong>：騎程約 <strong>8–10 分</strong>、每 15 分約 ¥120/人。
+                  <br/>• <strong>飯店周邊借車站</strong>：開 App 看即時空車（鄰近站點含「沖縄海邦銀行 松尾支店」、「希望ヶ丘公園（牧志 3-2）」、「サンシャインネクスト開南店」）。
+                  <br/>• <strong>波上宮周邊還車站</strong>：「Masiys Ocean Garden（若狭 1-14-15）」、「マックスバリュ若狭店（若狭 1-19-1）」、「New Normal Hotel in NAMINOUE（辻 2-9-3）」。
+                  <br/>• <strong>防雷提醒</strong>：出發前先在 App 預約「取車」與目的地「<strong>返却予約（還車格位）</strong>」，避免騎到現場滿車沒位子還！</li>
+                <li><strong>方案 B｜DiDi 叫車</strong>：約 8–10 分、¥800–1,000（若下雨或不想找單車站直接叫車最輕鬆）；純步行約 28 分。</li>
+              </ul>
+            </div>
+          </details>
+        </div></li>
+        <li><div class="t-time">17:30–19:30</div><div class="t-body"><strong>晚餐（國際通周邊，回飯店前順手逛超商買 D2 早餐＋找開 2–3 張萬元鈔）</strong>：
+          <div class="sub-note">
+            • <strong>近飯店首選</strong>：<a href="https://www.google.com/maps/dir/?api=1&origin=龍神ホテル浮島那覇&destination=首里天楼&travelmode=walking" target="_blank">首里天樓（琉球料理＋舞踊，步 4 分 ↗）</a> 或 <a href="https://www.google.com/maps/dir/?api=1&origin=龍神ホテル浮島那覇&destination=あんがま+国際通り&travelmode=walking" target="_blank">あんがま（島唄表演，步 7–8 分 ↗）</a><br/>
+            • <strong>飯店旁 24H 超商</strong>：<a href="https://www.google.com/maps/dir/?api=1&origin=龍神ホテル浮島那覇&destination=ローソン+国際通松尾店&travelmode=walking" target="_blank">Lawson 國際通松尾店（松尾 2-5-1，出門步行 30 秒 ↗）</a>（全家／7-Eleven 也都在步行 3 分內）
+          </div>
+          <details class="step-detail">
+            <summary>點此展開：兒子清單高分晚餐備用（波上宮回程順路／步 5–8 分）</summary>
+            <div class="step-detail-body">
+              <ul>
+                <li><strong><a href="https://www.google.com/maps/dir/?api=1&origin=龍神ホテル浮島那覇&destination=焼⾁もとぶ牧場+那覇店&travelmode=walking" target="_blank">燒肉本部牧場 那霸店（4.7★｜步 7–8 分 ↗）</a></strong>：就在縣廳前／波上宮回飯店的順路上！沖繩本部牛名店（¥3,000–9,000）。</li>
+                <li><strong><a href="https://www.google.com/maps/dir/?api=1&origin=龍神ホテル浮島那覇&destination=魚と肴+いち銀&travelmode=walking" target="_blank">魚と肴 いち銀（Ichigin，4.7★｜步 5–6 分 ↗）</a></strong>：高評分沖繩海鮮日本料理居酒屋（¥2,000–3,000）。</li>
+                <li><strong><a href="https://www.google.com/maps/dir/?api=1&origin=龍神ホテル浮島那覇&destination=国際通り屋台村&travelmode=walking" target="_blank">國際通屋台村（4.0★｜步 6–7 分 ↗）</a></strong>：熱鬧宵夜街，多攤串燒居酒屋任選。</li>
+                <li><em>註：1970 老店「ゆうなんぎい（步 9 分）」17:30 開門不能訂位，建議改排 D2 傍晚（17:15 排隊）較不趕。</em></li>
+              </ul>
+            </div>
+          </details>
         </div></li>
       </ul>
     </article>
@@ -721,21 +779,85 @@
     <article class="card" id="d2">
       <div class="day-header">
         <div>
-          <h3 class="day-title">D2 · 2/16（二）首里城正殿 · 玉陵 · 牧志市場 · 壺屋通</h3>
-          <div class="day-meta">單軌：牧志 ↔ 首里（單程 11 分 ¥290，來回 ¥580）｜傍晚 17:30 前先取 D3 單車</div>
+          <h3 class="day-title">D2 · 2/16（二）首里城正殿 · 玉陵 · 壺屋通 · 牧志市場</h3>
+          <div class="day-meta">單軌：美榮橋／牧志 ↔ 首里（單程 9–11 分 ¥290）或 CYCY 電輔車下坡滑回市區｜D3 單車改明天 09:00 取車，今晚免趕</div>
         </div>
         <span class="badge b-mint">正殿 10:00 場已預約 ✅</span>
       </div>
       <ul class="timeline">
-        <li><div class="t-time">08:30</div><div class="t-body"><strong>牧志站搭單軌 → <a href="https://maps.google.com/?q=首里駅" target="_blank">首里站</a></strong>（¥290，11 分），步行上坡約 15–20 分抵達守禮門，沿途慢拍歡會門、瑞泉門、漏刻門。</div></li>
-        <li><div class="t-time">10:00</div><div class="t-body"><strong><a href="https://maps.google.com/?q=首里城公園" target="_blank">首里城正殿內部參觀</a>（已付款 ¥2,000 ✅｜時段 10:00–10:29 入場）＋ <a href="https://maps.google.com/?q=玉陵" target="_blank">玉陵</a>（門票 ¥300/人）</strong>
-          <div class="sub-note"><strong>已購票 ✅（番號詳見確認信）</strong>（入場出示信件內 2 張 QR Code；<strong>館內須脫鞋</strong>，穿好穿脫的鞋，務必於 09:50 前到奉神門）。逛完正殿約 11:00，步行 5 分逛 <strong>玉陵</strong> 至 11:50。</div>
+        <li><div class="t-time">07:30–08:25</div><div class="t-body"><strong>早餐（飯店旁輕鬆解決）</strong>：房內加熱前晚 <a href="https://www.google.com/maps/dir/?api=1&origin=龍神ホテル浮島那覇&destination=ローソン+国際通松尾店&travelmode=walking" target="_blank">Lawson（步 30 秒 ↗）</a> 買的麵包咖啡，或出門吃兒子清單高分早餐！
+          <details class="step-detail">
+            <summary>點此展開：兒子清單超近早餐選擇（飯店步行 2–4 分內）</summary>
+            <div class="step-detail-body">
+              <ul>
+                <li><strong><a href="https://www.google.com/maps/dir/?api=1&origin=龍神ホテル浮島那覇&destination=87+DRIVE-IN+那覇&travelmode=walking" target="_blank">沖繩街頭早餐&amp;咖啡 87 DRIVE-IN（4.7★｜步 2 分 ↗）</a></strong>：美式街頭風早餐咖啡，出飯店轉彎就到。</li>
+                <li><strong><a href="https://www.google.com/maps/dir/?api=1&origin=龍神ホテル浮島那覇&destination=C%26C+BREAKFAST+OKINAWA&travelmode=walking" target="_blank">C&amp;C Breakfast（4.3★｜步 3–4 分 ↗）</a></strong>：牧志市場旁人氣夏威夷早午餐（舒芙蕾鬆餅／班尼迪克蛋）。</li>
+                <li><strong><a href="https://www.google.com/maps/dir/?api=1&origin=龍神ホテル浮島那覇&destination=福助の玉子焼き+市場本通り店&travelmode=walking" target="_blank">福助玉子燒（4.5★｜步 3–4 分 ↗）</a></strong> ／ <strong><a href="https://www.google.com/maps/dir/?api=1&origin=龍神ホテル浮島那覇&destination=ポーたま+牧志市場店&travelmode=walking" target="_blank">ポーたま 牧志市場店（步 3–4 分 ↗）</a></strong>。</li>
+              </ul>
+            </div>
+          </details>
         </div></li>
-        <li><div class="t-time">12:00</div><div class="t-body"><strong>走回首里站搭單軌回牧志站</strong>（¥290）。</div></li>
-        <li><div class="t-time">12:40</div><div class="t-body"><strong>午餐二選一</strong>：<a href="https://maps.google.com/?q=第一牧志公設市場" target="_blank">牧志公設市場</a>（1F 買海鮮、2F 燕食堂代客料理約 ¥550/人）或補吃 <a href="https://maps.google.com/?q=花笠食堂+平和通り" target="_blank">花笠食堂</a>（11:00–14:00 午餐時段最穩）。</div></li>
-        <li><div class="t-time">14:30</div><div class="t-body"><strong><a href="https://maps.google.com/?q=壺屋やちむん通り" target="_blank">壺屋通（陶器街）</a>散步喝咖啡</strong>（壺屋燒物博物館整修休館至 2027/3/31，逛兩側陶器選物店即可）。</div></li>
-        <li><div class="t-time">17:00</div><div class="t-body"><strong>【選配】提前取 D3 單車（非必要，建議改 D3 當天 09:00 取 1Day 方案更省事！）</strong>
-          <div class="sub-note">30.3 km 騎電輔車實際踩踏僅約 2–2.5 小時，D3 當天 09:00 取車至 17:30 還車（8.5 小時）已綽綽有餘，可省 ¥1,600（2人2天）又免去跟飯店交涉停放單車。若堅持提早 08:00 出發且飯店書面同意停放，才於 17:30 去琉Q取 24H 方案。</div>
+        <li><div class="t-time">08:30–09:45</div><div class="t-body"><strong>龍神飯店 → <a href="https://maps.google.com/?q=守礼門" target="_blank">首里城公園（守禮門）</a></strong>（抓 09:45 前抵達公園，沿途慢拍歡會門、瑞泉門、漏刻門，09:50 前到奉神門檢票）
+          <div class="sub-note">
+            📍 <a href="https://www.google.com/maps/dir/?api=1&origin=龍神ホテル浮島那覇&destination=美栄橋駅&travelmode=walking" target="_blank">步行：飯店 → 美榮橋站（約 9–10 分 ↗）</a> ｜ 📍 <a href="https://www.google.com/maps/dir/?api=1&origin=首里駅&destination=守礼門&travelmode=walking" target="_blank">步行：首里站 → 守禮門（上坡約 15–18 分 ↗）</a>
+          </div>
+          <details class="step-detail">
+            <summary>點此展開：交通雙方案（單軌電車省力 vs CYCY 共享電輔車直上首里城）</summary>
+            <div class="step-detail-body">
+              <ul>
+                <li><strong>方案 A｜單軌電車（最省力，推薦去程用）</strong>：從飯店走 9–10 分到<strong>美榮橋站</strong>（或走 11 分到<strong>牧志站</strong>）→ 搭單軌至<strong>首里站</strong>（9–11 分、¥290，刷 ICOCA）→ 步行緩上坡 15–18 分抵守禮門（若不想走上坡，首里站外搭計程車 3 分鐘約 ¥600 直達守禮門）。</li>
+                <li><strong>方案 B｜CYCY（HELLO CYCLING 共享電輔車）</strong>：<a href="https://www.google.com/maps/dir/?api=1&origin=龍神ホテル浮島那覇&destination=首里城公園&travelmode=bicycling" target="_blank">飯店 → 首里城單車導航（約 3.6 km／18–22 分 ↗）</a>。雖有上坡但電輔車踩得動；可還車在 <strong>「首里城公園南（首里当蔵町 3）」</strong>、<strong>「沖縄県立芸術大学」</strong> 或 <strong>「首里駅南口／北口」</strong>（出發前務必先在 App 預約還車格位！）。</li>
+                <li><strong>💡 最聰明混搭法</strong>：<strong>去程搭單軌上山省力</strong>，逛完吃完午餐後，<strong>回程改騎 CYCY 一路下坡爽溜 15 分回飯店旁還車！</strong></li>
+              </ul>
+            </div>
+          </details>
+        </div></li>
+        <li><div class="t-time">10:00–11:45</div><div class="t-body"><strong><a href="https://maps.google.com/?q=首里城公園" target="_blank">首里城正殿內部參觀</a>（10:00–10:29 場已購票 ✅）→ 步行 5 分逛 <a href="https://www.google.com/maps/dir/?api=1&origin=首里城公園+奉神門&destination=玉陵&travelmode=walking" target="_blank">玉陵（門票 ¥300/人 ↗）</a></strong>
+          <details class="step-detail">
+            <summary>點此展開：正殿入場規定、購入番號＆順遊景點（達摩寺）</summary>
+            <div class="step-detail-body">
+              <ul>
+                <li><strong>入場憑證</strong>：已購票 ✅（已實刷 NT$409／¥2,000），入場出示信箱內 <strong>2 張 QR Code</strong>（請先存手機相簿）。</li>
+                <li><strong>必看提醒</strong>：<strong>務必於 09:50 前抵達奉神門</strong>；<strong>正殿館內須脫鞋</strong>，當天請穿好穿脫的鞋（可自備輕便鞋袋）。</li>
+                <li><strong>動線節奏</strong>：10:00 進正殿逛至約 11:00 → 步行 5 分鐘至世界遺產 <strong>玉陵</strong>（琉球王室陵墓，門票 ¥300/人，逛約 40 分）。</li>
+                <li><strong>選配順遊（兒子清單）</strong>：若時間充裕體力好，可多走 10 分順逛清幽的 <a href="https://www.google.com/maps/dir/?api=1&origin=玉陵&destination=達磨寺+那覇&travelmode=walking" target="_blank">達摩寺（4.6★ ↗）</a>。</li>
+              </ul>
+            </div>
+          </details>
+        </div></li>
+        <li><div class="t-time">11:50–13:30</div><div class="t-body"><strong>午餐雙動線（超順路！）＋ 下山返回牧志／飯店區</strong>
+          <div class="sub-note">
+            • <strong>路線 1（首里吃完再下山｜兒子清單強推！）</strong>：從玉陵步行 7–8 分直達 <a href="https://www.google.com/maps/dir/?api=1&origin=玉陵&destination=首里そば&travelmode=walking" target="_blank">首里沖繩麵（首里そば，4.4★ ↗）</a>（週二有營業 ✅，11:30–14:00 賣完打烊），吃完走 5 分到 <a href="https://www.google.com/maps/dir/?api=1&origin=首里そば&destination=首里駅&travelmode=walking" target="_blank">首里站（步 5 分 ↗）</a> 搭單軌回市區（或借 CYCY 一路下坡滑回飯店！）。<br/>
+            • <strong>路線 2（先回牧志吃）</strong>：搭單軌回牧志站 → 吃 <a href="https://www.google.com/maps/dir/?api=1&origin=牧志駅&destination=第一牧志公設市場&travelmode=walking" target="_blank">牧志公設市場（1F 買海鮮＋2F 燕食堂代客料理 ¥550/人 ↗）</a> 或 <a href="https://www.google.com/maps/dir/?api=1&origin=第一牧志公設市場&destination=花笠食堂+平和通り&travelmode=walking" target="_blank">花笠食堂（11:00–14:00 ↗）</a>。
+          </div>
+          <details class="step-detail">
+            <summary>點此展開：牧志周邊兒子清單備用午餐＆下山騎車路線</summary>
+            <div class="step-detail-body">
+              <ul>
+                <li><strong><a href="https://www.google.com/maps/dir/?api=1&origin=龍神ホテル浮島那覇&destination=JEF+サンライズなは店&travelmode=walking" target="_blank">JEF Sunrise Naha（4.3★｜步 5 分 ↗）</a></strong>：沖繩限定苦瓜漢堡、午餐肉漢堡，就在平和通／壺屋通旁。</li>
+                <li><strong><a href="https://www.google.com/maps/dir/?api=1&origin=龍神ホテル浮島那覇&destination=すば処+ちるぐゎー&travelmode=walking" target="_blank">Soba Chiruguwa（4.0★｜步 6 分 ↗）</a></strong>：牧志巷內在地沖繩麵。</li>
+                <li><strong>下山騎 CYCY 爽滑導航</strong>：<a href="https://www.google.com/maps/dir/?api=1&origin=首里そば&destination=龍神ホテル浮島那覇&travelmode=bicycling" target="_blank">首里そば → 龍神飯店（約 3.5 km 下坡 15 分 ↗）</a>（於「首里駅南口／首里城公園南」借車，還於飯店旁「沖縄海邦銀行 松尾支店」或「希望ヶ丘公園」）。</li>
+              </ul>
+            </div>
+          </details>
+        </div></li>
+        <li><div class="t-time">14:30–16:45</div><div class="t-body"><strong><a href="https://www.google.com/maps/dir/?api=1&origin=龍神ホテル浮島那覇&destination=壺屋やちむん通り&travelmode=walking" target="_blank">壺屋通（やちむん通り陶器街）散步喝咖啡（飯店步行 6–7 分 ↗）</a></strong>
+          <div class="sub-note">逛百年石疊道兩側沖繩陶器選物店、找間老屋咖啡館歇腳（註：壺屋燒物博物館整修休館至 2027/3/31）。逛完可先回飯店放戰利品、小歇一下。</div>
+        </div></li>
+        <li><div class="t-time">17:15–19:30</div><div class="t-body"><strong>晚餐（今晚不用趕取單車，從容排 1970 傳奇老店！）</strong>
+          <div class="sub-note">
+            • <strong>首推</strong>：<a href="https://www.google.com/maps/dir/?api=1&origin=龍神ホテル浮島那覇&destination=ゆうなんぎい&travelmode=walking" target="_blank">ゆうなんぎい（Yunangi 沖繩料理老店，步 9 分 ↗）</a> — 17:30 開門不能訂位，<strong>17:15 到剛好第一輪免久等</strong>！
+          </div>
+          <details class="step-detail">
+            <summary>點此展開：備用晚餐（兒子清單高分店）＆ 明早 D3 單車睡前準備</summary>
+            <div class="step-detail-body">
+              <ul>
+                <li><strong><a href="https://www.google.com/maps/dir/?api=1&origin=龍神ホテル浮島那覇&destination=焼肉レストラン+ロインズ+久茂地店&travelmode=walking" target="_blank">Yakiniku Restaurant Roins 久茂地店（4.3★｜步 8 分 ↗）</a></strong> ／ <strong><a href="https://www.google.com/maps/dir/?api=1&origin=龍神ホテル浮島那覇&destination=焼⾁もとぶ牧場+那覇店&travelmode=walking" target="_blank">燒肉本部牧場 那霸店（4.7★｜步 7–8 分 ↗）</a></strong>。</li>
+                <li><strong><a href="https://www.google.com/maps/dir/?api=1&origin=龍神ホテル浮島那覇&destination=魚と肴+いち銀&travelmode=walking" target="_blank">魚と肴 いち銀（4.7★｜步 5–6 分 ↗）</a></strong> ／ <strong><a href="https://www.google.com/maps/dir/?api=1&origin=龍神ホテル浮島那覇&destination=たこ屋本店+那覇松尾&travelmode=walking" target="_blank">Takoya Honten 那霸松尾（章魚燒 4.3★｜步 4 分 ↗）</a></strong>。</li>
+                <li><strong>⚡ 睡前準備（明天 D3 南部單車日）</strong>：把<strong>小米 17、DJI Action 4＋電池、行動電源、Garmin fēnix 6X</strong> 全部充飽電；順手去飯店旁 Lawson 買好明天早餐與補水，明早 08:40 出門走去琉Q取車！</li>
+              </ul>
+            </div>
+          </details>
         </div></li>
       </ul>
     </article>
@@ -744,30 +866,87 @@
     <article class="card" id="d3">
       <div class="day-header">
         <div>
-          <h3 class="day-title">D3 · 2/17（三）南部平路海景單車日（估算約 30.3 km）</h3>
-          <div class="day-meta">車款：大輪徑電動跨界車（已確認 ✅｜省電模式續航約 80 km）｜平路海景｜避開南城陡坡</div>
+          <h3 class="day-title">D3 · 2/17（三）南部平路海景 5 站慢遊單車日（實測 31.7 km）</h3>
+          <div class="day-meta">車款：大輪徑電動跨界車（已確認 ✅｜省電續航約 80 km）｜純平路每騎 20–30 分停一站｜晚上選配夜景</div>
         </div>
         <span class="badge b-mint">2/17 琉Q已確定 ✅</span>
       </div>
       <div class="alert alert-good">
-        <strong>路線與取車提醒（店長下村 12/28 回信確認）</strong>：實測約 <strong>29.1 km</strong>（09:00 取車 ¥3,000/台、17:30 還車，<strong>省電模式續航約 80 km</strong> 零電量焦慮）。<strong>找店路線</strong>：背對「ビューティサロンマキ（Beauty Salon Maki）」走左斜前 <strong>RYUQ CYCLE 看板階梯</strong>入巷內右手邊第 3 間。<strong>重要規定</strong>：① 雨天／改期須於<strong>取車前 3 小時（06:00 前）</strong>聯絡可免費取消；② <strong>密碼鎖絕對不可纏在車架上</strong>（放包包／菜籃或纏龍頭手把）；③ 倒車刮傷務必主動告知（否則最低罰 ¥5,000 起）；④ 店家保險僅含第三人賠償，<strong>不含自身受傷醫療險</strong>（台灣旅平險必保）。<strong>騎乘注意</strong>：避開單車禁行的「海空隧道」，下午北上逆風請預留體力。
+        <strong>取車與安全重點（店長下村 12/28 回信確認）</strong>：09:00 取車（¥3,000/台現場付）、17:30 前還車，<strong>省電續航約 80 km</strong>（本路線僅 31.7 km 零電量焦慮）。<strong>兩大提醒</strong>：① 那霸～豐崎路段避開單車禁行的「海空隧道」；② 下午北返逆風，特別安排小祿下午茶把回程切半最輕鬆！
+        <details class="step-detail">
+          <summary>點此展開：琉Q 找店暗號、免費取消期限＆ 4 條騎乘紅線</summary>
+          <div class="step-detail-body">
+            <ul>
+              <li><strong>找店暗號（牧志 3-18-13-1F）</strong>：<strong>背對「ビューティサロンマキ（Beauty Salon Maki）」</strong>，走左斜前有 <strong>RYUQ CYCLE 看板的階梯</strong>入巷，<strong>右手邊第 3 間</strong>（門關著請撥 <code>098-836-5023</code> 或寄信 <code>ryuqrb@gmail.com</code>）。</li>
+              <li><strong>免費取消期限</strong>：遇雨或改期只要於<strong>取車前 3 小時（當天 06:00 前）</strong>聯絡即免費取消。</li>
+              <li><strong>密碼鎖禁纏車架</strong>：騎車時放包包／菜籃或纏龍頭手把，<strong>絕對禁止纏在車架上</strong>（刮傷烤漆照價索賠）。</li>
+              <li><strong>倒車刮傷務必主動告知</strong>：主動報備輕傷 ¥500–1,000；隱瞞被發現直接 <strong>¥5,000 起跳</strong>。</li>
+              <li><strong>保險範圍</strong>：店家僅保第三人賠償（1 億日圓），<strong>不含車體損壞與自身受傷醫療險</strong>（台灣旅平險必保）。</li>
+            </ul>
+          </div>
+        </details>
       </div>
       <ul class="timeline">
-        <li><div class="t-time">09:00</div><div class="t-body"><strong>琉Q牧志店取車（1Day 方案 ¥3,000/台）</strong>，檢查車況、胎壓、電量與導航 → 09:15 出發。開啟 <strong>自転車NAVITIME</strong>「坡道少」模式＋Garmin GPX。</div></li>
-        <li><div class="t-time">10:15</div><div class="t-body"><strong><a href="https://maps.google.com/?q=豊崎海浜公園+美らSUNビーチ" target="_blank">豐崎海濱公園（美らSUN海灘）</a></strong>（累計約 10.2 km）— 700 公尺白沙灘看飛機起降、吹海風休息。</div></li>
-        <li><div class="t-time">11:15</div><div class="t-body"><strong><a href="https://maps.google.com/?q=道の駅いとまん+お魚センター" target="_blank">糸滿魚市場（道の駅いとまん）</a></strong>（累計約 13.9 km，平日營業約 9:00–18:00）— 停留 60–90 分從容吃午餐！現切生魚片、烤海膽龍蝦、旁有農產物直販所（うまんちゅ市場）買水果。</div></li>
-        <li><div class="t-time">13:15</div><div class="t-body"><strong><a href="https://maps.google.com/?q=瀬長島ウミカジテラス" target="_blank">瀨長島 Umikaji Terrace</a></strong>（累計約 21.5 km）— 騎過跨海堤道上島看飛機降落。<em>註：幸福鬆餅未提前兩週預約幾乎吃不到，建議改選免排隊海景咖啡廳／義式冰淇淋。</em></div></li>
-        <li><div class="t-time">15:00</div><div class="t-body"><strong>【視體力、逆風與剩餘電量擇一加碼】</strong>
+        <li><div class="t-time">08:40–09:15</div><div class="t-body"><strong>龍神飯店步行 11–13 分（沿國際通往牧志站方向）→ 琉Q牧志店取車（09:00）→ 09:15 檢查出發</strong>
           <div class="sub-note">
-            • <strong>加碼 A（魚市場後往南來回約 +5 km）</strong>：<a href="https://maps.google.com/?q=美々ビーチいとまん" target="_blank">美々ビーチいとまん（美美海灘）</a>。<br/>
-            • <strong>加碼 B（順路免繞）</strong>：<a href="https://maps.google.com/?q=沖縄アウトレットモール+あしびなー" target="_blank">ASHIBINAA Outlet</a>（10:00–20:00）。
+            📍 <a href="https://www.google.com/maps/dir/?api=1&origin=龍神ホテル浮島那覇&destination=琉Qレンタサイクル&travelmode=walking" target="_blank">步行導航：龍神飯店 → 琉Q牧志店（約 900m／11–13 分 ↗）</a>（店在巷內 Google 街景拍不到，到牧志站旁認「ビューティサロンマキ」對面有 RYUQ CYCLE 看板的階梯走入巷內右第 3 間；取車開啟 <strong>Garmin fēnix 6X（已匯入 ✅）</strong> ＋ <strong>手機 Velodash（已匯入 ✅）</strong>）
           </div>
         </div></li>
-        <li><div class="t-time">16:00</div><div class="t-body"><strong>北上逆風慢騎返程 → 17:30 前回琉Q牧志店還車</strong>（主線累計約 30.3 km；回程約 8.8 km）。還車後回飯店盥洗，國際通晚餐。</div></li>
+        <li><div class="t-time">09:30–10:10</div><div class="t-body"><strong>第 1 站：<a href="https://maps.google.com/?q=沖縄県護国神社" target="_blank">奧武山公園 ＆ 沖繩縣護國神社 ＋ 沖宮</a></strong>（3.8 km｜停留 40 分）
+          <div class="sub-note">
+            📍 <a href="https://www.google.com/maps/dir/?api=1&origin=琉Qレンタサイクル&destination=沖縄県護国神社&travelmode=bicycling" target="_blank">路線參考：琉Q → 奧武山公園／護國神社（3.8 km ↗）</a> — 車鎖外圍駐輪場，走進綠蔭公園參拜護國神社（兒子清單 4.4★）與琉球八社「沖宮」；2 月中旬適逢<strong>日職讀賣巨人隊春訓</strong>，可順道一瞥！
+          </div>
+        </div></li>
+        <li><div class="t-time">10:45–11:25</div><div class="t-body"><strong>第 2 站：<a href="https://maps.google.com/?q=豊崎海浜公園+美らSUNビーチ" target="_blank">豐崎海濱公園（美らSUN海灘）</a></strong>（+7.6 km，累計 11.4 km｜停留 40 分）
+          <div class="sub-note">
+            📍 <a href="https://www.google.com/maps/dir/?api=1&origin=沖縄県護国神社&destination=豊崎海浜公園+美らSUNビーチ&travelmode=bicycling" target="_blank">單車導航：奧武山公園 → 豐崎美らSUN海灘（7.6 km ↗）</a> — 700 公尺白沙灘吹海風看飛機起降；對面即 <strong>iias 沖繩豐崎</strong> 商場（吹冷氣上廁所補水超方便）。
+          </div>
+        </div></li>
+        <li><div class="t-time">11:45–13:15</div><div class="t-body"><strong>第 3 站：<a href="https://maps.google.com/?q=道の駅いとまん+お魚センター" target="_blank">糸滿魚市場（道の駅いとまん）＆ 農夫市集 Umanchu 市場</a></strong>（+3.7 km，累計 15.1 km｜停留 90 分）
+          <div class="sub-note">
+            📍 <a href="https://www.google.com/maps/dir/?api=1&origin=豊崎海浜公園+美らSUNビーチ&destination=道の駅いとまん+お魚センター&travelmode=bicycling" target="_blank">單車導航：豐崎海灘 → 糸滿魚市場（3.7 km ↗）</a> — 午餐大啖現切生魚片、烤海膽龍蝦；吃飽逛隔壁農產市集（兒子清單）買 2 月當季沖繩草莓／柑橘。
+          </div>
+          <details class="step-detail">
+            <summary>點此展開：選配小加碼（美美海灘 +4.5 km／Outlet）</summary>
+            <div class="step-detail-body">
+              <ul>
+                <li><strong><a href="https://www.google.com/maps/dir/?api=1&origin=道の駅いとまん&destination=美々ビーチいとまん&travelmode=bicycling" target="_blank">美々ビーチいとまん（美美海灘｜往南僅 2.2 km、來回 +4.5 km ↗）</a></strong>：人少水超藍，吃飽消食看海很舒服。</li>
+                <li><strong><a href="https://www.google.com/maps/dir/?api=1&origin=道の駅いとまん&destination=沖縄アウトレットモール+あしびなー&travelmode=bicycling" target="_blank">ASHIBINAA Outlet（10:00–20:00｜北返順路 ↗）</a></strong>：想逛街可順道停靠。</li>
+              </ul>
+            </div>
+          </details>
+        </div></li>
+        <li><div class="t-time">13:50–15:20</div><div class="t-body"><strong>第 4 站：<a href="https://maps.google.com/?q=瀬長島ウミカジテラス" target="_blank">瀨長島 Umikaji Terrace</a></strong>（+7.8 km，累計 22.9 km｜停留 90 分）
+          <div class="sub-note">
+            📍 <a href="https://www.google.com/maps/dir/?api=1&origin=道の駅いとまん+お魚センター&destination=瀬長島ウミカジテラス&travelmode=bicycling" target="_blank">單車導航：糸滿魚市場 → 瀨長島（7.8 km ↗）</a> — 騎跨海堤道上島看飛機貼頭頂降落！免排隊海景咖啡廳／義式冰淇淋，或吃兒子清單 <strong>Oyaji no Maguro</strong>（4.3★ 海鮮），島頂另有 <strong>龍神之湯</strong>。
+          </div>
+        </div></li>
+        <li><div class="t-time">15:45–16:25</div><div class="t-body"><strong>第 5 站（回程逆風中繼歇腳）：<a href="https://maps.google.com/?q=オハコルテ+小禄店" target="_blank">oHacorte 小祿店水果塔下午茶</a></strong>（+3.9 km，累計 26.8 km｜停留 40 分）
+          <div class="sub-note">
+            📍 <a href="https://www.google.com/maps/dir/?api=1&origin=瀬長島ウミカジテラス&destination=オハコルテ+小禄店&travelmode=bicycling" target="_blank">路線參考：瀨長島 → oHacorte 小祿店（3.9 km ↗）</a> — 兒子清單名店（4.4★）！把回程逆風切半坐下來吃水果塔喝咖啡（若想吃熱麵，旁 200 m 即兒子清單 <a href="https://www.google.com/maps/dir/?api=1&origin=オハコルテ+小禄店&destination=琉球新麺+通堂+小禄本店&travelmode=walking" target="_blank">琉球新麵 通堂 小祿本店 4.4★ ↗</a>）。
+          </div>
+        </div></li>
+        <li><div class="t-time">16:50–17:15</div><div class="t-body"><strong>返回琉Q牧志店還車（+4.9 km，總計 31.7 km）→ 步行回飯店沖澡休息</strong>
+          <div class="sub-note">
+            📍 <a href="https://www.google.com/maps/dir/?api=1&origin=オハコルテ+小禄店&destination=琉Qレンタサイクル&travelmode=bicycling" target="_blank">路線參考：oHacorte 小祿店 → 琉Q牧志店（4.9 km ↗）</a>（若店門關著，車停入口門右側上鎖、修車包放菜籃即可）
+          </div>
+        </div></li>
+        <li><div class="t-time">18:30–21:00</div><div class="t-body"><strong>晚餐 ＆【體力充裕選配】那霸夜景彩蛋</strong>（今晚順便將明天北上過夜包收好；<strong>2 件大行李明早直接留房內即可，飯店已確認派人代移櫃檯 ✅</strong>）
+          <details class="step-detail">
+            <summary>點此展開：D3 晚餐備選 ＆ 2 個不累那霸夜景彩蛋（累了直接略過！）</summary>
+            <div class="step-detail-body">
+              <ul>
+                <li><strong>夜景彩蛋 A｜最省力高空微醺</strong>：<a href="https://www.google.com/maps/dir/?api=1&origin=龍神ホテル浮島那覇&destination=ハイアット+リージェンシー+那覇+沖縄&travelmode=walking" target="_blank">那霸凱悅酒店 18F「the bar」（飯店步行 6–7 分 ↗）</a> — 坐著吹冷氣看市區夜景，喝完走 6 分鐘回房睡覺。</li>
+                <li><strong>夜景彩蛋 B｜那霸百萬燈海＋城牆打燈</strong>：<a href="https://www.google.com/maps/dir/?api=1&origin=龍神ホテル浮島那覇&destination=西のアザナ&travelmode=driving" target="_blank">首里城「西のアザナ（西台）」夜間點燈（DiDi 約 12–15 分 ¥1,400–1,600 ↗）</a> — 免費展望台俯瞰那霸燈海＋紅牆打燈至 24:00。</li>
+                <li><strong>✅ 明早 D4 行李零煩惱（12/30 Kawaguchi 回信確認）</strong>：2/18 早上 08:05 直接把 <strong>2 件大行李留在房內、鎖上房門、鑰匙投進 1F 鑰匙回收箱</strong>即可，飯店人員會幫忙移至櫃檯保管！</li>
+              </ul>
+            </div>
+          </details>
+        </div></li>
       </ul>
       <div style="margin-top:10px">
-        <a class="btn btn-primary" href="https://www.google.com/maps/dir/琉Qレンタサイクル+牧志/豊崎海浜公園+美らSUNビーチ/道の駅いとまん/瀬長島ウミカジテラス/琉Qレンタサイクル+牧志" target="_blank">📍 Google Maps 景點預覽（騎車請用 NAVITIME／Garmin）</a>
-        <a class="btn btn-outline" href="#bike-maps">🗺️ 看下方示意單車地圖</a>
+        <a class="btn btn-primary" href="https://www.google.com/maps/dir/琉Qレンタサイクル/沖縄県護国神社/豊崎海浜公園+美らSUNビーチ/道の駅いとまん+お魚センター/瀬長島ウミカジテラス/オハコルテ+小禄店/琉Qレンタサイクル" target="_blank">📍 Google Maps 整日 5 站總覽（騎車用 fēnix 6X ＋ Velodash）</a>
+        <a class="btn btn-outline" href="#bike-maps">🗺️ 看下方單車地圖</a>
       </div>
     </article>
 
@@ -775,21 +954,77 @@
     <article class="card" id="d4">
       <div class="day-header">
         <div>
-          <h3 class="day-title">D4 · 2/18（四）北上 · 美麗海水族館 · 備瀨福木林道</h3>
-          <div class="day-meta">07:35 退房寄大行李 → 08:40 縣廳北口搭山原急行 YKB888（¥1,900/人）</div>
+          <h3 class="day-title">D4 · 2/18（四）北上 · 美麗海水族館 · 備瀨福木林道 · 美麗海村</h3>
+          <div class="day-meta">08:05 飯店步行 11–13 分 → 08:40 縣廳北口（Palette Kumoji 前）搭山原急行 YKB888（¥1,900/人）</div>
         </div>
         <span class="badge b-mint">已訂房 ✅ 美麗海村 2号店</span>
       </div>
       <ul class="timeline">
-        <li><div class="t-time">07:10</div><div class="t-body"><strong>吃早餐</strong>（前一晚於國際通超商買好麵包飯糰，或房內廚房簡單加熱）→ <strong>08:15 退房出發（大行李已確認免費寄放龍神ホテル浮島那覇 1F 櫃檯 ✅）</strong>。<em>※ 注意：櫃檯服務時間為 09:00–22:00，建議於 2/17（D3）晚上先將 2 件大行李交櫃檯保管，或提前回覆飯店告知 08:15 早出發。</em>只背輕量過夜後背包，<strong>直接步行約 8–9 分鐘即可抵達「縣廳北口」公車站（免轉單軌！）</strong>。</div></li>
-        <li><div class="t-time">08:20</div><div class="t-body"><strong>抵達 <a href="https://maps.google.com/?q=県庁北口+バス停" target="_blank">縣廳北口</a> 排隊</strong>（全席自由、滿座不能站，旺季早班車恐在機場即滿；<strong>備案：可事前線上訂位的「沖繩機場接駁巴士 OAS」</strong>）。</div></li>
-        <li><div class="t-time">08:40</div><div class="t-body"><strong>搭山原急行 YKB888 北上</strong> → 約 10:45 抵「記念公園前」（¥1,900/人，<strong>上車刷 ICOCA／感應信用卡前，須先口頭告知司機下車站名「記念公園前」待司機設定票價再刷</strong>）。</div></li>
-        <li><div class="t-time">11:00</div><div class="t-body"><strong><a href="https://maps.google.com/?q=沖縄美ら海水族館" target="_blank">美麗海水族館</a>（門票 ¥2,180/人，8:30–18:30）</strong>— 黑潮之海鯨鯊、13:00 海豚劇場、午餐於 4F INOH 自助餐或 1F Cafe Ocean Blue。<em>註：過夜包建議輕量化隨身背；若寄放水族館置物櫃，逛完備瀨須預留 15 分鐘走回水族館取包再叫車。</em></div></li>
-        <li><div class="t-time">14:30</div><div class="t-body"><strong>海洋博公園免費區</strong>（海龜館、海牛館、翡翠海灘）→ <strong>15:15 步行前往 <a href="https://maps.google.com/?q=備瀬のフクギ並木" target="_blank">備瀨福木林道</a></strong>（約 1.65 km，預留 <strong>25–30 分鐘</strong>含找路拍照，於林道散步約 1 小時）。</div></li>
-        <li><div class="t-time">16:40</div><div class="t-body"><strong>★ 搭計程車前往 <a href="https://maps.google.com/?q=美ら海ビレッジ" target="_blank">美麗海村旅館（美ら海ビレッジ）</a></strong>（位本部町豐原，實查距備瀨約 1.5–2.5 km、車程 3–5 分、車資估 ¥1,000–1,300 含迎車費）
+        <li><div class="t-time">07:10–08:05</div><div class="t-body"><strong>早餐 ＆ 退房出發（2 件大行李直接留房內、鎖門、鑰匙投 1F 鑰匙箱即可 ✅）</strong>
+          <details class="step-detail">
+            <summary>點此展開：飯店 12/30 回信確認退房寄行李流程 ＆ 過夜包必帶清單</summary>
+            <div class="step-detail-body">
+              <ul>
+                <li><strong>✅ 超貼心免搬行李流程（12/30 Kawaguchi 回信確認）</strong>：2/18 早上提早出門時，<strong>直接把 2 件大行李留在房間內 → 鎖好房門 → 只將房門鑰匙投入 1F 的鑰匙回收箱（Key drop box）</strong>，飯店人員會親自幫你們將行李移到櫃檯保管至 2/19 傍晚！</li>
+                <li><strong>過夜包極簡化</strong>：只帶 1 套換洗衣物、盥洗／充電線、行動電源、護照、ICOCA、日幣現金與防風外套即可！</li>
+              </ul>
+            </div>
+          </details>
+        </div></li>
+        <li><div class="t-time">08:05–08:40</div><div class="t-body"><strong>步行 11–13 分至 <a href="https://www.google.com/maps/dir/?api=1&origin=龍神ホテル浮島那覇&destination=パレットくもじ&travelmode=walking" target="_blank">縣廳北口站牌（Palette Kumoji 正門前 ↗）</a> 排隊 → 08:40 搭山原急行 YKB888 北上</strong>
           <div class="sub-note">
-            <strong>【北部叫車與晚餐規劃（美麗海村 12/29 回信確認 ✅）】</strong> ① <strong>2/18 傍晚（備瀨→旅館）</strong>：旅館回覆<strong>美麗海水族館中央閘門（Central Gate）常有計程車排班</strong>，從備瀨往水族館方向步行沿途也攔得到車（備援 DiDi／GO／本部サンシー交通 0980-47-2141）。② <strong>2/19 早上（旅館→今歸仁城跡）</strong>：<strong>2/18 Check-in 時直接請櫃檯人員幫忙叫車即可！</strong>③ <strong>D4 晚餐</strong>：鄉下夜間無車不易覓食，建議傍晚搭車順路停超商／超市買食材回旅館廚房自煮，或事前預約附近食堂並約好回程車。
+            📍 <a href="https://www.google.com/maps/dir/?api=1&origin=県庁北口+バス停+那覇&destination=記念公園前+バス停+本部町&travelmode=transit" target="_blank">公車路線導航：縣廳北口 → 記念公園前（約 2 小時 5 分，車上可即時追蹤行車位置與下車站 ↗）</a>
           </div>
+          <details class="step-detail">
+            <summary>點此展開：認明往北站牌、刷卡規則＆滿座備案</summary>
+            <div class="step-detail-body">
+              <ul>
+                <li><strong>精準站牌位置</strong>：往美麗海水族館（下り）的山原急行站牌就在 <strong>「パレットくもじ（Palette Kumoji）」百貨正門口</strong>（勿走到對面往機場方向）。建議 <strong>08:20 前抵達排隊</strong>。</li>
+                <li><strong>上車刷卡規則（¥1,900/人）</strong>：全席自由、滿座不給站。<strong>上車刷 ICOCA 或感應信用卡前，務必先口頭告訴司機「記念公園前（Kinen-koen-mae）」</strong>，等司機設定好票價再感應！</li>
+                <li><strong>旺季備案</strong>：2 月若擔心早班車從機場就客滿，出發前 1 週可考慮改訂可先劃位的「<strong>沖繩機場接駁巴士（OAS）</strong>」。</li>
+              </ul>
+            </div>
+          </details>
+        </div></li>
+        <li><div class="t-time">10:45–14:30</div><div class="t-body"><strong>抵「記念公園前」→ <a href="https://www.google.com/maps/dir/?api=1&origin=記念公園前+バス停+本部町&destination=沖縄美ら海水族館&travelmode=walking" target="_blank">沖繩美麗海水族館（步行 5 分 ↗）</a></strong>（門票 ¥2,180/人，8:30–18:30）
+          <details class="step-detail">
+            <summary>點此展開：館內重點動線、13:00 海豚秀、午餐與置物櫃提醒</summary>
+            <div class="step-detail-body">
+              <ul>
+                <li><strong>館內精華</strong>：黑潮之海大水槽（鯨鯊＋鬼蝠魟）→ 13:00 戶外 <strong>Okichan 海豚劇場（免費）</strong> → 海龜館、海牛館、翡翠海灘。</li>
+                <li><strong>館內午餐</strong>：4F <strong>INOH 自助餐</strong>（看海景）或 1F <strong>Cafe Ocean Blue</strong>（大水槽旁輕食）；或出館去對面 Hanasaki Marche 美食街。</li>
+                <li><strong>過夜包寄放提醒</strong>：若把過夜包寄放水族館入口投幣置物櫃，逛完備瀨福木林道後<strong>須走回水族館中央閘門取包再攔排班計程車</strong>（正好順路！）。</li>
+              </ul>
+            </div>
+          </details>
+        </div></li>
+        <li><div class="t-time">15:00–16:30</div><div class="t-body"><strong>經「翡翠海灘北口」捷徑步行 10 分 → <a href="https://www.google.com/maps/dir/?api=1&origin=エメラルドビーチ+北ゲート&destination=備瀬のフクギ並木&travelmode=walking" target="_blank">備瀨福木林道（約 900m／10 分 ↗）</a> 散步或租單車漫遊</strong>
+          <details class="step-detail">
+            <summary>點此展開：省力捷徑（園區遊園車 ¥200）、林道租單車／水牛車玩法</summary>
+            <div class="step-detail-body">
+              <ul>
+                <li><strong>省力捷徑</strong>：逛完海龜館、海牛館順遊 <strong>翡翠海灘</strong>（可搭海洋博公園內電動遊園車 ¥200/次直達），從<strong>翡翠海灘北口（北ゲート）</strong>走出即達備瀨村口，只要平路走約 10 分鐘（若累了亦可從水族館中央閘門搭計程車 3 分約 ¥600–700 直達）。</li>
+                <li><strong>🚲 備瀨入口租單車／水牛車</strong>：北部無 CYCY 共享單車，但林道入口處就有在地租車店（如「並木レンタサイクル」，一般車約 ¥500/小時、電輔車約 ¥1,000/小時）及水牛車，騎一圈 2 萬棵福木綠色隧道＋<strong>備瀨崎海岸</strong>只要 35–45 分！</li>
+                <li><strong>回程銜接</strong>：16:30 前結束備瀨，往水族館方向散步回去取包／攔排班計程車。</li>
+              </ul>
+            </div>
+          </details>
+        </div></li>
+        <li><div class="t-time">16:40–17:15</div><div class="t-body"><strong>★ 攔排班計程車 → <a href="https://www.google.com/maps/dir/?api=1&origin=沖縄美ら海水族館+中央ゲート&destination=美ら海ビレッジ2号店&travelmode=driving" target="_blank">美麗海村 2号店（2nd Village Office 報到 ↗）</a></strong>（車程 3–5 分、約 ¥1,000–1,300）
+          <div class="sub-note">
+            <strong>✅ 旅館 12/29 回信確認</strong>：① <strong>水族館中央閘門（Central Gate）</strong>常駐排班計程車，從備瀨往水族館走沿途也攔得到（備援：DiDi／GO／本部サンシー交通 <code>0980-47-2141</code>）；② <strong>報到請至「2nd Village Office」</strong>（事前入住資料已填妥 ✅，加速 Check-in）；③ <strong>Check-in 時當場請櫃檯幫忙預約明早 08:30 往今歸仁城跡的計程車！</strong>
+          </div>
+          <details class="step-detail">
+            <summary>點此展開：D4 晚餐 ＆ D5 早餐解決方案（旅館周邊無步行超市必看！）</summary>
+            <div class="step-detail-body">
+              <ul>
+                <li><strong>⚠️ 實查環境提醒</strong>：美麗海村周邊屬安靜別墅區，<strong>沒有步行可達的超市</strong>，最近超商（Lawson 海洋博公園前店）走路也要 10–15 分帶坡度。</li>
+                <li><strong>方案 A｜最輕鬆（推薦）</strong>：16:40 搭計程車往旅館途中，<strong>直接請司機順路臨停 <a href="https://www.google.com/maps/dir/?api=1&origin=沖縄美ら海水族館&destination=ローソン+海洋博公園前店&travelmode=driving" target="_blank">Lawson 海洋博公園前店（車程 2 分 ↗）</a> 5 分鐘</strong>，一次買齊今晚晚餐（便當／小菜／啤酒飲料）與<strong>明早 D5 早餐</strong>，直接回包棟別墅開廚房加熱悠閒吃！</li>
+                <li><strong>方案 B｜先吃飽海人海鮮再回旅館</strong>：16:45 先在水族館旁的 <a href="https://www.google.com/maps/dir/?api=1&origin=沖縄美ら海水族館&destination=海人料理+海邦丸&travelmode=walking" target="_blank">海人料理 海邦丸（Hanasaki Marche 內 ↗）</a> 吃沖繩海鮮定食，吃飽順路買隔天早餐再搭車 3 分鐘回旅館休息！</li>
+                <li>📎 <a href="https://www.youtube.com/watch?v=TQko-60ukxA" target="_blank">2nd Village Office 報到路線影片 ↗</a></li>
+              </ul>
+            </div>
+          </details>
         </div></li>
       </ul>
     </article>
@@ -799,20 +1034,60 @@
       <div class="day-header">
         <div>
           <h3 class="day-title">D5 · 2/19（五）今歸仁城跡 · 古宇利島 · 返回那霸</h3>
-          <div class="day-meta">三島線一日券 ¥1,000（僅含三島線＋城跡↔村役場；村役場回那霸空港線車資另計約 ¥1,900/人）</div>
+          <div class="day-meta">山原急行四島線（原三島線）一日券 ¥1,000（含城跡↔村役場↔古宇利）｜回那霸空港線另計 ¥1,900/人</div>
         </div>
-        <span class="badge b-amber">出發前必核對 2027 冬季班表</span>
+        <span class="badge b-amber">出發前 1 週必核對 2027 冬季班表</span>
       </div>
       <div class="alert alert-warn">
-        <strong>D5 關鍵提醒（不可錯過班次表）</strong>：三島線與空港線在「今歸仁村役場」銜接，錯過一班將大幅延誤回那霸。以下為依現行平日班次規劃之參考節奏，<strong>出發前 1 週務必至山原急行官網核對 2027/2 正式發車時刻並填入備忘</strong>。
+        <strong>D5 關鍵提醒（不可錯過轉乘班次）</strong>：四島線與空港線在<strong>「今歸仁村役場」</strong>銜接，錯過一班將延誤回那霸。以下為依現行平日班次規劃之節奏，<strong>出發前 1 週務必至山原急行官網核對 2027/2 正式時刻表！</strong>
       </div>
       <ul class="timeline">
-        <li><div class="t-time">08:30</div><div class="t-body"><strong>美麗海村旅館退房</strong>，過夜包隨身。搭前一天請旅館預約的計程車（約 15 分）前往 <a href="https://maps.google.com/?q=今帰仁城跡" target="_blank">今歸仁城跡</a>。</div></li>
-        <li><div class="t-time">08:50</div><div class="t-body"><strong>今歸仁城跡（門票 ¥1,000/人）</strong>— 世界遺產曲線城牆，從容參觀約 1.5 小時（至 10:20）。</div></li>
-        <li><div class="t-time">10:40 / 10:58</div><div class="t-body"><strong>搭山原急行「三島線」往 <a href="https://maps.google.com/?q=古宇利島" target="_blank">古宇利島</a></strong>（依現行平日班表為 10:40 或 10:58 今歸仁城跡上車、村役場轉乘，約 11:55 抵古宇利；車上買「古宇利フリーきっぷ」一日券 ¥1,000，<strong>不含回那霸整段空港線</strong>）。</div></li>
-        <li><div class="t-time">11:55–14:20</div><div class="t-body"><strong>古宇利島精華慢玩（約 2.5 小時）</strong>：專心玩 <strong>古宇利大橋海灘 → 古宇利之驛ソラハシ → <a href="https://maps.google.com/?q=コウリシュリンプ" target="_blank">古宇利蝦蝦飯</a></strong>（<em>無車＋背過夜包不建議硬衝島北端距大橋 3 km 的心形岩，除非現場包計程車或租電動滑板車</em>）。</div></li>
-        <li><div class="t-time">14:30</div><div class="t-body"><strong>搭三島線回「今歸仁村役場」→ 轉乘山原急行空港線回那霸</strong>（約 17:30 抵縣廳北口、17:45 回到牧志；另刷 ICOCA／信用卡或付現約 ¥1,900/人）。</div></li>
-        <li><div class="t-time">17:30–18:30</div><div class="t-body"><strong>回牧志飯店取回大行李重新入住</strong>（遇週五下班車潮易逾 18:00，<strong>不趕著去取明天單車</strong>，D6 當天 09:00 再輕鬆取 1Day 車即可）。</div></li>
+        <li><div class="t-time">07:30–08:30</div><div class="t-body"><strong>早餐（房內加熱昨買麵包咖啡）→ 08:30 退房搭櫃檯預約計程車 → <a href="https://www.google.com/maps/dir/?api=1&origin=美ら海ビレッジ2号店&destination=今帰仁城跡&travelmode=driving" target="_blank">今歸仁城跡（車程約 15 分 ↗）</a></strong>
+          <div class="sub-note">過夜包隨身（或洽城跡售票處寄放）；計程車已於昨晚 Check-in 時請美麗海村櫃檯代訂 ✅（備援：本部サンシー交通 <code>0980-47-2141</code>）。</div>
+        </div></li>
+        <li><div class="t-time">08:50–10:20</div><div class="t-body"><strong><a href="https://maps.google.com/?q=今帰仁城跡" target="_blank">今歸仁城跡（世界遺產｜門票 ¥1,000/人）</a></strong> — 沿壯闊曲線城牆眺望東海，從容參觀約 1.5 小時（2 月上旬–中旬若運氣好還能見尾聲寒緋櫻！）。</div></li>
+        <li><div class="t-time">10:40 / 10:58</div><div class="t-body"><strong>於「今歸仁城跡」搭山原急行「四島線（原三島線）」→ 村役場轉乘 → 抵 <a href="https://www.google.com/maps/dir/?api=1&origin=今帰仁城跡&destination=古宇利島の駅ソラハシ&travelmode=transit" target="_blank">古宇利島の駅ソラハシ（公車路線追蹤 ↗）</a></strong>
+          <details class="step-detail">
+            <summary>點此展開：一日券購買方式 ＆ 轉乘防呆提醒</summary>
+            <div class="step-detail-body">
+              <ul>
+                <li><strong>車上買一日券</strong>：向司機買 <strong>「古宇利フリーきっぷ」一日券 ¥1,000/人</strong>（涵蓋今歸仁城跡 ↔ 今歸仁村役場 ↔ 古宇利島全段，<strong>不含下午村役場回那霸的空港線</strong>）。</li>
+                <li><strong>下車站名</strong>：於 <strong>「古宇利島の駅ソラハシ」</strong>（古宇利大橋北端）下車，一走出去就是海灘與市集！</li>
+              </ul>
+            </div>
+          </details>
+        </div></li>
+        <li><div class="t-time">11:55–14:20</div><div class="t-body"><strong>古宇利島精華慢玩 ＆ 午餐（約 2.5 小時，下車點 5 分鐘圈內一次玩透！）</strong>
+          <div class="sub-note">
+            📍 <a href="https://www.google.com/maps/dir/?api=1&origin=古宇利島の駅ソラハシ&destination=コウリシュリンプ&travelmode=walking" target="_blank">步行導航：巴士站 → 古宇利蝦蝦飯 KOURI SHRIMP（約 350m／3–4 分 ↗）</a>（兒子清單 4.3★！）
+          </div>
+          <details class="step-detail">
+            <summary>點此展開：島上 2.5 小時動線建議 ＆ 蝦蝦飯排隊撇步</summary>
+            <div class="step-detail-body">
+              <ul>
+                <li><strong>建議順序</strong>：11:55 下車先衝 <strong>古宇利蝦蝦飯（KOURI SHRIMP）</strong>避開 12:30 尖峰排隊（蒜香奶油蝦飯必點，頂樓海景座位超美）→ 吃飽散步至 <strong>古宇利海灘 ＆ 古宇利大橋橋頭</strong> 拍絕美蒂芬妮藍海水 → 逛 <strong>古宇利之驛ソラハシ</strong> 買沖繩伴手禮或吃冰等車。</li>
+                <li><strong>為何不硬衝心形岩</strong>：心形岩在島北端距大橋約 3 km（有陡坡），無車＋背過夜包不建議硬走；若真的想去，古宇利海洋塔或橋頭可搭計程車／島上接駁，但須嚴守 14:20 前回到巴士站！</li>
+              </ul>
+            </div>
+          </details>
+        </div></li>
+        <li><div class="t-time">14:30–17:30</div><div class="t-body"><strong>於「古宇利島の駅ソラハシ」搭四島線回「今歸仁村役場」→ 轉乘山原急行空港線返那霸</strong>
+          <div class="sub-note">
+            📍 <a href="https://www.google.com/maps/dir/?api=1&origin=今帰仁村役場&destination=県庁北口+バス停+那覇&travelmode=transit" target="_blank">公車路線追蹤：今歸仁村役場 → 縣廳北口（約 2 小時 ↗）</a>（另刷 ICOCA／信用卡或付現 <strong>¥1,900/人</strong>，上車前同樣口頭告知司機「県庁北口」）
+          </div>
+        </div></li>
+        <li><div class="t-time">17:30–18:30</div><div class="t-body"><strong>抵「縣廳北口」→ 步行 11–13 分回 <a href="https://www.google.com/maps/dir/?api=1&origin=県庁北口+バス停+那覇&destination=龍神ホテル浮島那覇&travelmode=walking" target="_blank">龍神ホテル浮島那覇（步行導航 ↗）</a> 取回 2 件大行李並辦理第 2 段入住</strong>
+          <details class="step-detail">
+            <summary>點此展開：D5 晚餐建議 ＆ 明早 D6 中部單車日睡前準備</summary>
+            <div class="step-detail-body">
+              <ul>
+                <li><strong>週五傍晚節奏</strong>：回那霸逢週五下班車潮，抵達飯店常已近 18:15，今晚輕鬆吃飯店旁美食即可（<strong>明早 D6 09:00 再去琉Q取車，今晚免趕！</strong>）。</li>
+                <li><strong>晚餐推薦（離飯店步 4–8 分）</strong>：前幾天沒吃到的兒子清單口袋店任選 — <a href="https://www.google.com/maps/dir/?api=1&origin=龍神ホテル浮島那覇&destination=焼⾁もとぶ牧場+那覇店&travelmode=walking" target="_blank">燒肉本部牧場（4.7★ ↗）</a>、<a href="https://www.google.com/maps/dir/?api=1&origin=龍神ホテル浮島那覇&destination=魚と肴+いち銀&travelmode=walking" target="_blank">魚と肴 いち銀（4.7★ ↗）</a>、<a href="https://www.google.com/maps/dir/?api=1&origin=龍神ホテル浮島那覇&destination=とんかつ小やじ那覇店&travelmode=walking" target="_blank">とんかつ小やじ（4.6★ ↗）</a> 或 <a href="https://www.google.com/maps/dir/?api=1&origin=龍神ホテル浮島那覇&destination=国際通り屋台村&travelmode=walking" target="_blank">國際通屋台村 ↗</a>。</li>
+                <li><strong>⚡ 睡前準備（明天 D6 中部單車日）</strong>：把 <strong>小米 17、DJI Action 4＋電池、行動電源、Garmin fēnix 6X</strong> 充飽電，房內洗衣機＋瓦斯烘衣機也可趁今晚洗一輪衣服！</li>
+              </ul>
+            </div>
+          </details>
+        </div></li>
       </ul>
     </article>
 
@@ -820,29 +1095,63 @@
     <article class="card" id="d6">
       <div class="day-header">
         <div>
-          <h3 class="day-title">D6 · 2/20（六）中部西海岸單車日（估算約 34.7 km）</h3>
-          <div class="day-meta">避開隔日 2/21 馬拉松管制｜砍掉逆風殘波岬｜主線至美國村折返，加碼最多擇一</div>
+          <h3 class="day-title">D6 · 2/20（六）中部西海岸海景單車日（實測 32.7 km）</h3>
+          <div class="day-meta">避開隔日 2/21 馬拉松管制｜上午北上微逆風、下午南下順風｜美國村折返最輕鬆</div>
         </div>
         <span class="badge b-mint">2/20 琉Q已收件（已追問正式確認信）</span>
       </div>
       <div class="alert alert-good">
-        <strong>動線與連假人潮提醒</strong>：主線估值約 <strong>34.7 km</strong>（當日 09:00 取 1Day 車最輕鬆）。注意：① 港川外人住宅與國道 58 號大謝名有緩坡且車速快，美國村回牧志約 15.8 km 含內陸幹道；② <strong>2/20（六）適逢日職春訓＋隔日馬拉松＋日本 2/23 天皇誕生日連休檔期</strong>，宜野灣與美國村人車極多，午餐建議提早至 <strong>11:15 前</strong>或先訂位！
+        <strong>動線與連假人潮提醒</strong>：OSRM 實測約 <strong>32.7 km</strong>（省電續航 80 km 零焦慮；09:00 取 1Day 車 ¥3,000/台、17:30 還車）。注意：① 港川外人住宅與國道 58 號大謝名有緩坡且車速快，騎車專心看 <strong>fēnix 6X ＋ Velodash</strong>；② <strong>2/20（六）適逢日職春訓＋隔日沖繩馬拉松＋日本三連休</strong>，宜野灣與美國村人車多，<strong>午餐建議 11:30 前入座或先訂位！</strong>
       </div>
       <ul class="timeline">
-        <li><div class="t-time">09:00</div><div class="t-body"><strong>琉Q牧志店取車（1Day 方案 ¥3,000/台）</strong> → 09:15 出發北上（上午北上逆風、下午南下順風）。</div></li>
-        <li><div class="t-time">10:00</div><div class="t-body"><strong><a href="https://maps.google.com/?q=港川ステイツサイドタウン" target="_blank">港川外人住宅（浦添）</a></strong>（累計約 6.7 km）— 美式平房小巷拍照、外帶 oHacorté 水果塔或手沖咖啡。</div></li>
-        <li><div class="t-time">10:45</div><div class="t-body"><strong><a href="https://maps.google.com/?q=ぎのわん海浜公園" target="_blank">宜野灣海濱公園</a></strong>（11.7 km）→ <strong><a href="https://maps.google.com/?q=アラハビーチ" target="_blank">安良波公園</a></strong>（16.7 km）→ <strong>11:30 前抵達 <a href="https://maps.google.com/?q=美浜アメリカンビレッジ" target="_blank">北谷美國村</a></strong>（18.8 km，避開週六中午排隊潮先吃午餐再逛街）。</div></li>
-        <li><div class="t-time">14:00</div><div class="t-body"><strong>【選配加碼：僅限體力、風況與剩餘電量俱佳時】</strong>
+        <li><div class="t-time">08:40–09:15</div><div class="t-body"><strong>龍神飯店步行 11–13 分 → <a href="https://www.google.com/maps/dir/?api=1&origin=龍神ホテル浮島那覇&destination=琉Qレンタサイクル&travelmode=walking" target="_blank">琉Q牧志店取車（步行導航 ↗）</a> → 09:15 出發北上</strong>
+          <div class="sub-note">開啟 <strong>Garmin fēnix 6X ＋ Velodash（載入 D6 GPX）</strong>；順路經過 2.5 km 處即兒子清單 <a href="https://www.google.com/maps/dir/?api=1&origin=琉Qレンタサイクル&destination=泊いゆまち&travelmode=bicycling" target="_blank">泊港漁市場（泊いゆまち 4.2★｜06:00 開門 ↗）</a>，有興致可停 15 分買小盒鮪魚生魚片當早點！</div>
+        </div></li>
+        <li><div class="t-time">09:50–10:35</div><div class="t-body"><strong>第 1 站：<a href="https://maps.google.com/?q=港川ステイツサイドタウン" target="_blank">港川外人住宅（浦添）</a></strong>（累計約 6.7 km｜停留 45 分）
           <div class="sub-note">
-            • <strong>選配 A（往北來回約 +12 km）</strong>：<a href="https://maps.google.com/?q=道の駅かでな" target="_blank">嘉手納道之驛</a> 頂樓看美軍基地戰機起降。<br/>
-            • 若人潮擁擠或已累，直接以美國村折返最輕鬆安全（不建議同天再加座喜味城跡）。
+            📍 <a href="https://www.google.com/maps/dir/?api=1&origin=琉Qレンタサイクル&destination=港川ステイツサイドタウン&travelmode=bicycling" target="_blank">路線參考：琉Q → 港川外人住宅（6.7 km ↗）</a> — 美式復古平房小巷拍照、逛兒子清單 <a href="https://maps.google.com/?q=オハコルテ+港川店" target="_blank">oHacorte 港川本店（4.3★）</a> 或 <a href="https://maps.google.com/?q=hoppepan+浦添" target="_blank">hoppepan 麵包（4.5★）</a>。
           </div>
         </div></li>
-        <li><div class="t-time">15:15</div><div class="t-body"><strong>南下返程回那霸</strong>（約 15.8 km，途經宜野灣可順停 <a href="https://maps.google.com/?q=鳥と卵の専門店+鳥玉+大謝名店" target="_blank">鳥玉 大謝名店</a> 吃厚蛋燒下午茶）→ <strong>17:30 前還車</strong>。</div></li>
+        <li><div class="t-time">10:55–11:30</div><div class="t-body"><strong>第 2 站：<a href="https://maps.google.com/?q=ぎのわん海浜公園" target="_blank">宜野灣海濱公園</a> → 第 3 站：<a href="https://maps.google.com/?q=アラハビーチ" target="_blank">安良波公園（Araha Beach）</a></strong>（累計 11.7 → 16.7 km）
+          <div class="sub-note">
+            📍 <a href="https://www.google.com/maps/dir/?api=1&origin=港川ステイツサイドタウン&destination=ぎのわん海浜公園&travelmode=bicycling" target="_blank">港川 → 宜野灣海濱公園（5.0 km ↗）</a> ｜ 📍 <a href="https://www.google.com/maps/dir/?api=1&origin=ぎのわん海浜公園&destination=アラハビーチ&travelmode=bicycling" target="_blank">宜野灣 → 安良波公園（5.0 km ↗）</a>
+          </div>
+          <details class="step-detail">
+            <summary>點此展開：沿途亮點（DeNA 春訓）＆ 宜野灣兒子清單咖啡</summary>
+            <div class="step-detail-body">
+              <ul>
+                <li><strong>宜野灣海濱公園</strong>：2 月剛好是<strong>日職橫濱 DeNA 海灣之星春訓基地</strong>，週六氣氛超熱鬧！旁有兒子清單 <a href="https://maps.google.com/?q=Bloom+Coffee+Okinawa+Ginowan" target="_blank">Bloom Coffee（4.8★）</a> 與客美多咖啡。</li>
+                <li><strong>安良波公園</strong>：沿無敵西海岸單車道一路平坦直騎，看海盜船白沙灘與蔚藍海景。</li>
+              </ul>
+            </div>
+          </details>
+        </div></li>
+        <li><div class="t-time">11:45–14:45</div><div class="t-body"><strong>第 4 站：<a href="https://maps.google.com/?q=美浜アメリカンビレッジ" target="_blank">北谷美國村（美浜アメリカンビレッジ）</a> 午餐＋海景咖啡＋逛街（停留 3 小時）</strong>（累計約 18.8 km）
+          <div class="sub-note">
+            📍 <a href="https://www.google.com/maps/dir/?api=1&origin=アラハビーチ&destination=美浜アメリカンビレッジ&travelmode=bicycling" target="_blank">路線參考：安良波公園 → 美國村（2.1 km ↗）</a>（<strong>週六中午人潮多，抵達先吃午餐再逛！</strong>）
+          </div>
+          <details class="step-detail">
+            <summary>點此展開：兒子清單「美國村 6 大必吃名店」＆ 選配加碼（嘉手納道之驛）</summary>
+            <div class="step-detail-body">
+              <ul>
+                <li><strong>🔥 頂級燒肉</strong>：<a href="https://maps.google.com/?q=琉球の牛+北谷店" target="_blank">琉球之牛 北谷店（4.8★／1.1萬評）</a>（週六極熱門，建議官網提前訂位）。</li>
+                <li><strong>🍣 迴轉壽司</strong>：<a href="https://maps.google.com/?q=グルメ回転寿司市場+美浜店" target="_blank">迴轉壽司市場 美濱店（4.2★）</a> — 在地人也愛的平價大份量壽司（¥2,000–4,000）。</li>
+                <li><strong>🍜 輕食／在地麵</strong>：<a href="https://maps.google.com/?q=ポーたま+北谷アメリカンビレッジ店" target="_blank">豬肉蛋飯糰 北谷店（4.4★）</a> 或往北騎 2 km 吃 <a href="https://maps.google.com/?q=浜屋そば+北谷" target="_blank">浜屋沖繩麵（4.4★）</a>。</li>
+                <li><strong>☕ 海景下午茶</strong>：<a href="https://maps.google.com/?q=Zhyvago+Coffee+Works+Okinawa" target="_blank">Zhyvago Coffee Works（4.6★）</a>（西岸美式咖啡名店）或 <a href="https://maps.google.com/?q=カフェ+ハノン+北谷" target="_blank">Hanon 鬆餅（4.5★）</a>。</li>
+                <li><strong>【選配加碼】</strong>若體力極佳，可往北再騎 6 km（來回 +12 km）到 <a href="https://www.google.com/maps/dir/?api=1&origin=美浜アメリカンビレッジ&destination=道の駅かでな&travelmode=bicycling" target="_blank">嘉手納道之驛（看美軍戰機起降 ↗）</a>；否則在美國村悠閒喝咖啡折返最舒服！</li>
+              </ul>
+            </div>
+          </details>
+        </div></li>
+        <li><div class="t-time">15:00–17:15</div><div class="t-body"><strong>下午南下順風輕鬆返程 → 17:30 前回琉Q牧志店還車</strong>（返程約 14–15 km，總計 32.7 km）
+          <div class="sub-note">
+            📍 <a href="https://www.google.com/maps/dir/?api=1&origin=美浜アメリカンビレッジ&destination=琉Qレンタサイクル&travelmode=bicycling" target="_blank">路線參考：美國村 → 琉Q牧志店（約 15 km 順風返程 ↗）</a> — 途中可順停 <a href="https://maps.google.com/?q=A%26W+牧港店" target="_blank">A&amp;W 牧港店（兒子清單 4.3★ 美式復古旗艦店）</a> 或 <a href="https://maps.google.com/?q=鳥と卵の専門店+鳥玉+大謝名店" target="_blank">鳥玉 大謝名店</a> 歇腳喝麥根沙士！還車後步行回龍神飯店沖澡、國際通晚餐。
+          </div>
+        </div></li>
       </ul>
       <div style="margin-top:10px">
-        <a class="btn btn-primary" href="https://www.google.com/maps/dir/琉Qレンタサイクル+牧志/港川ステイツサイドタウン/ぎのわん海浜公園/アラハビーチ/美浜アメリカンビレッジ/琉Qレンタサイクル+牧志" target="_blank">📍 Google Maps 景點預覽（騎車請用 NAVITIME／Garmin）</a>
-        <a class="btn btn-outline" href="#bike-maps">🗺️ 看下方示意單車地圖</a>
+        <a class="btn btn-primary" href="https://www.google.com/maps/dir/琉Qレンタサイクル/港川ステイツサイドタウン/ぎのわん海浜公園/アラハビーチ/美浜アメリカンビレッジ/琉Qレンタサイクル" target="_blank">📍 Google Maps 整日景點總覽（騎車用 fēnix 6X ＋ Velodash）</a>
+        <a class="btn btn-outline" href="#bike-maps">🗺️ 看下方單車地圖</a>
       </div>
     </article>
 
@@ -850,21 +1159,56 @@
     <article class="card" id="d7">
       <div class="day-header">
         <div>
-          <h3 class="day-title">D7 · 2/21（日）玉泉洞 · 下午雙方案（避開中部馬拉松賽道）</h3>
-          <div class="day-meta">今天是沖繩馬拉松，避開中部主要管制區（出發前仍查周邊交管）｜善用玉泉洞 DiDi 乘車處</div>
+          <h3 class="day-title">D7 · 2/21（日）玉泉洞 · 南城海景／奧武島（避開中部馬拉松）</h3>
+          <div class="day-meta">今天是第 31 回沖繩馬拉松，避開中部賽道專玩南部｜83 號公車只收現金（備妥千元鈔！）</div>
         </div>
         <span class="badge b-amber">馬拉松日避開中部</span>
       </div>
       <ul class="timeline">
-        <li><div class="t-time">08:30</div><div class="t-body"><strong>牧志站搭單軌 → 旭橋站（¥250）</strong>，步行至 <a href="https://maps.google.com/?q=那覇バスターミナル" target="_blank">那霸巴士總站</a> 轉搭 <strong>83 號玉泉洞線</strong>（¥670，只收現金或 OKICA；週日班次較少，預估搭約 09:05 班次、車程 50–60 分）。</div></li>
-        <li><div class="t-time">約 10:00</div><div class="t-body"><strong><a href="https://maps.google.com/?q=おきなわワールド" target="_blank">沖繩世界・玉泉洞</a>（門票 ¥2,000/人）</strong>— 鐘乳石洞 890m、王國村、Eisa 太鼓表演，園內午餐。</div></li>
-        <li><div class="t-time">13:45</div><div class="t-body"><strong>★ 在入口「DiDi 專用計程車招呼站（橘色看板）」掃碼／開 App 叫車</strong>（假日郊區請預留候車時間，並備 GO Taxi），下午二選一：
+        <li><div class="t-time">08:40–10:00</div><div class="t-body"><strong>搭 83 號玉泉洞線公車 → <a href="https://www.google.com/maps/dir/?api=1&origin=開南+バス停+那覇&destination=おきなわワールド&travelmode=transit" target="_blank">沖繩世界・玉泉洞（公車路線追蹤｜車程 45–55 分 ↗）</a></strong>
           <div class="sub-note">
-            • <strong>方案 A（景觀變化大，優先推薦！）</strong>：叫車至 <a href="https://maps.google.com/?q=奥武島" target="_blank">奧武島</a>（約 3.5 km、車程 8 分）吃炸天婦羅看貓咪，或至 <a href="https://maps.google.com/?q=知念岬公園" target="_blank">知念岬公園</a>＋<a href="https://maps.google.com/?q=斎場御嶽" target="_blank">齋場御嶽</a>（約 11.8 km、車程 19 分；<strong>2026/10 起門票 ¥600/人，須先在對面「南城市地域物產館」購票再步行約 10 分入場，冬季最後售票至 16:45</strong>；週日下午回那霸公車少，叫計程車約 ¥4,500–5,500）。<br/>
-            • <strong>方案 B（雨備／血拚／補看夕陽）</strong>：叫車約 25 分（約 ¥3,500–4,000）直達 <a href="https://maps.google.com/?q=沖縄アウトレットモール+あしびなー" target="_blank">ASHIBINAA Outlet</a> 或 <a href="https://maps.google.com/?q=瀬長島ウミカジテラス" target="_blank">瀨長島</a>，省下搭巴士繞回那霸總站的折返時間。
+            📍 <a href="https://www.google.com/maps/dir/?api=1&origin=龍神ホテル浮島那覇&destination=開南+バス停+那覇&travelmode=walking" target="_blank">省力近站：飯店步行 6–7 分直達「開南」站（免轉單軌！↗）</a> ｜ 📍 <a href="https://www.google.com/maps/dir/?api=1&origin=龍神ホテル浮島那覇&destination=那覇バスターミナル&travelmode=walking" target="_blank">起站保位：那霸巴士總站 9 號月台（步 14 分 ↗）</a>
           </div>
+          <details class="step-detail">
+            <summary>點此展開：83 號公車搭車付費規則 ＆ 週日班次提醒</summary>
+            <div class="step-detail-body">
+              <ul>
+                <li><strong>💰 只收現金或 OKICA（不收 ICOCA／信用卡！）</strong>：單程約 ¥670/人，車上換鈔機只吃千元鈔，請帶妥零錢與千元鈔。</li>
+                <li><strong>週日班次少</strong>：83 號週日約 1 小時一班（預估搭 09:05 左右班次），<strong>出發前 1 週務必查最新時刻表</strong>；若不想等公車，從龍神飯店直接叫 DiDi 計程車去玉泉洞約 30–35 分（約 ¥4,000–4,800）。</li>
+              </ul>
+            </div>
+          </details>
         </div></li>
-        <li><div class="t-time">18:00</div><div class="t-body"><strong>回牧志國際通最後採買藥妝伴手禮、打包行李</strong>。</div></li>
+        <li><div class="t-time">10:00–13:30</div><div class="t-body"><strong><a href="https://maps.google.com/?q=おきなわワールド" target="_blank">沖繩世界・玉泉洞（門票 ¥2,000/人）</a></strong> — 890 公尺鐘乳石洞、王國村玻璃工藝、震撼 Eisa 傳統太鼓秀（建議園內簡單吃或留肚子去下午方案吃天婦羅／海景餐廳！）。</div></li>
+        <li><div class="t-time">13:45–17:00</div><div class="t-body"><strong>★ 於玉泉洞入口「DiDi 專用計程車招呼站（橘色看板）」叫車，下午三選一：</strong>
+          <div class="sub-note">
+            • <strong>方案 A1（最輕鬆愜意・兒子清單神店串聯！）</strong>：叫車 8 分（3.5 km）至 <a href="https://www.google.com/maps/dir/?api=1&origin=おきなわワールド&destination=奥武島&travelmode=driving" target="_blank">奧武島（貓島 ↗）</a> 吃現炸天婦羅＋看海逗貓！<br/>
+            • <strong>方案 A2（世界遺產絶景）</strong>：叫車 19 分（11.8 km）至 <a href="https://www.google.com/maps/dir/?api=1&origin=おきなわワールド&destination=知念岬公園&travelmode=driving" target="_blank">知念岬公園（兒子清單 4.4★ ↗）</a> ＋ <a href="https://www.google.com/maps/dir/?api=1&origin=知念岬公園&destination=斎場御嶽&travelmode=walking" target="_blank">齋場御嶽（↗）</a>。<br/>
+            • <strong>方案 B（雨備／血拚／夕陽）</strong>：叫車 25 分（約 ¥3,500–4,000）直達 <a href="https://www.google.com/maps/dir/?api=1&origin=おきなわワールド&destination=沖縄アウトレットモール+あしびなー&travelmode=driving" target="_blank">ASHIBINAA Outlet ↗</a> 或 <a href="https://www.google.com/maps/dir/?api=1&origin=おきなわワールド&destination=瀬長島ウミカジテラス&travelmode=driving" target="_blank">瀨長島 ↗</a>。
+          </div>
+          <details class="step-detail">
+            <summary>點此展開：奧武島／南城兒子清單美食、齋場御嶽買票規則＆回那霸交通</summary>
+            <div class="step-detail-body">
+              <ul>
+                <li><strong>🍤 奧武島必吃（兒子清單雙強）</strong>：<a href="https://maps.google.com/?q=中本鮮魚てんぷら店" target="_blank">中本天婦羅店（4.1★）</a> ＆ <a href="https://maps.google.com/?q=大城てんぷら店" target="_blank">大城天婦羅店（4.4★）</a>（海菜／花枝／魚肉天婦羅超便宜！）。</li>
+                <li><strong>🌊 南城無敵海景餐廳（兒子清單）</strong>：<a href="https://maps.google.com/?q=カフェ+やぶさち" target="_blank">Cafe Yabusachi（4.4★）</a>，就在玉泉洞往奧武島／知念岬順路上，坐擁海景吃午餐或下午茶超美！</li>
+                <li><strong>⛩️ 齋場御嶽購票注意</strong>：2026/10 起門票調整為 <strong>¥600/人</strong>，<strong>須先於對面「南城市地域物產館」買票再步行約 10 分入場</strong>（冬季最後售票至 <strong>16:45</strong>）。</li>
+                <li><strong>回那霸提醒</strong>：週日下午南城公車少，建議直接用 <strong>DiDi／GO Taxi</strong> 叫車回龍神飯店（約 ¥4,000–5,500，兩人分攤省時又輕鬆；郊區叫車請預留 10–15 分候車時間）。</li>
+              </ul>
+            </div>
+          </details>
+        </div></li>
+        <li><div class="t-time">18:00–21:30</div><div class="t-body"><strong>回國際通最後採買伴手禮、享用沖繩最後一頓大餐 ＆ 收行李</strong>
+          <details class="step-detail">
+            <summary>點此展開：明早返台打包＆ 2026/11 日本免稅退稅新制打包必看</summary>
+            <div class="step-detail-body">
+              <ul>
+                <li><strong>2026/11 日本免稅新制</strong>：無舊制密封袋，但明天機場須在<strong>託運行李前先經海關查驗確認退稅</strong>！免稅購買的高單價戰利品請集中放在行李箱最上層，方便海關抽查。</li>
+                <li><strong>行李秤重</strong>：虎航託運每人 <strong>≤ 20 kg</strong>、手提每人 <strong>≤ 10 kg</strong>；小米 17、DJI Action 4 與所有行動電源／電池務必全部進隨身背包。</li>
+              </ul>
+            </div>
+          </details>
+        </div></li>
       </ul>
     </article>
 
@@ -872,16 +1216,63 @@
     <article class="card" id="d8">
       <div class="day-header">
         <div>
-          <h3 class="day-title">D8 · 2/22（一）輕鬆返台</h3>
-          <div class="day-meta">已開票 IT289（14:00 那霸 → 14:55 高雄｜座位 11A/11B｜每人 20kg 託運）｜單軌：牧志 → 機場 16 分 ¥320</div>
+          <h3 class="day-title">D8 · 2/22（一）輕鬆收尾 · 那霸機場退稅採買 · 返抵高雄</h3>
+          <div class="day-meta">已開票 IT289（14:00 那霸 → 14:55 高雄｜座位 11A/11B｜每人 20kg 託運）</div>
         </div>
-        <span class="badge b-ocean">不排景點輕鬆收尾</span>
+        <span class="badge b-ocean">不排景點輕鬆返台</span>
       </div>
       <ul class="timeline">
-        <li><div class="t-time">08:30</div><div class="t-body"><strong>悠閒早餐、最後整理行李</strong>（確認托運與手提 ≤ 10kg 符合虎航規定）。</div></li>
-        <li><div class="t-time">09:45</div><div class="t-body"><strong>退房，牧志站搭單軌直達那霸機場</strong>（16 分、¥320）。</div></li>
-        <li><div class="t-time">10:30</div><div class="t-body"><strong>抵達國際線航廈（預留 2026/11 退稅新制海關確認時間，須於託運行李前辦理）</strong>，報到託運後逛機場伴手禮。</div></li>
-        <li><div class="t-time">14:00</div><div class="t-body"><strong>搭乘虎航 IT289 返回高雄（14:55 抵達）</strong>，旅程圓滿結束。</div></li>
+        <li><div class="t-time">08:30–10:00</div><div class="t-body"><strong>悠閒早餐、最後檢查房間與行李秤重</strong>（龍神飯店退房時間 <strong>10:30 前</strong>）
+          <details class="step-detail">
+            <summary>點此展開：退房前 4 項必查（行李重量、電池手提、住宿稅）</summary>
+            <div class="step-detail-body">
+              <ul>
+                <li><strong>行李重量複查</strong>：虎航託運每人 <strong>≤ 20 kg</strong>、手提每人 <strong>≤ 10 kg</strong>（若超重趁現在把重物改放隨身或平均分配兩箱）。</li>
+                <li><strong>電池全放隨身背包</strong>：小米 17、DJI Action 4 與備用電池、<strong>行動電源（每人 ≤ 2 顆、≤ 100Wh，機上全程禁放頭頂置物櫃且禁用禁充）</strong>。</li>
+                <li><strong>免稅品放最上層</strong>：方便等一下機場海關抽查退稅。</li>
+                <li><strong>清點房間與費用</strong>：確認護照、充電器、眼鏡、洗烘好的衣物沒遺漏；確認沖繩 2% 住宿稅已結清。</li>
+              </ul>
+            </div>
+          </details>
+        </div></li>
+        <li><div class="t-time">10:00–10:30</div><div class="t-body"><strong>辦理退房 → 前往那霸機場國際線航廈（建議 10:30–10:45 抵達）</strong>
+          <div class="sub-note">
+            📍 <a href="https://www.google.com/maps/dir/?api=1&origin=龍神ホテル浮島那覇&destination=那覇空港+国際線旅客ターミナル&travelmode=driving" target="_blank">DiDi 計程車直達（推薦！約 15–18 分／¥1,600–2,000 ↗）</a> ｜ 📍 <a href="https://www.google.com/maps/dir/?api=1&origin=龍神ホテル浮島那覇&destination=那覇空港駅&travelmode=transit" target="_blank">單軌方案：縣廳前站 → 那霸機場（13 分／¥290 ↗）</a>
+          </div>
+          <details class="step-detail">
+            <summary>點此展開：為何回程推薦直接從飯店門口叫 DiDi 去機場？</summary>
+            <div class="step-detail-body">
+              <ul>
+                <li>回程兩箱裝滿戰利品（近 40 kg），從龍神飯店推去單軌站要走 12–14 分，到機場單軌站還要走 8–10 分進國際線。</li>
+                <li>直接從 1F 門口叫 <strong>DiDi 計程車</strong>直達國際線 3F 出境門口只要 15–18 分、兩人合計約 ¥1,600–2,000（台幣不到 400 元），省力十倍！</li>
+              </ul>
+            </div>
+          </details>
+        </div></li>
+        <li><div class="t-time">10:45–13:15</div><div class="t-body"><strong>那霸機場國際線：先辦退稅確認 → 虎航 IT289 報到託運 → 逛國內線美食＆最後伴手禮</strong>
+          <details class="step-detail">
+            <summary>點此展開：2026/11 退稅新制順序、虎航開關櫃時間 ＆ 機場必買必吃</summary>
+            <div class="step-detail-body">
+              <ul>
+                <li><strong>① 先過海關退稅確認（託運行李前！）</strong>：2026/11 日本新制須在<strong>掛託運行李前</strong>先持護照與免稅商品至海關確認退款，再辦報到。</li>
+                <li><strong>② 虎航 IT289 報到掛行李</strong>：14:00 起飛，約 <strong>11:30 開櫃、13:15 準時關櫃</strong>（領登機證、掛 2 件 20kg 託運）。</li>
+                <li><strong>③ 逛國內線航廈（超好買！）</strong>：託運完兩手空空走到隔壁國內線 2F 買沖繩限定伴手禮（御果子御殿紅芋塔、Royces 石垣島生巧克力、雪鹽金楚糕），順便吃最後一頓午餐（國內線 1F 有<strong>豬肉蛋飯糰機場店</strong>、3F/4F 有沖繩麵與琉球迴轉壽司）。</li>
+                <li><strong>④ 12:45 前回國際線過隨身安檢＆出境</strong> → 13:30 登機（座位 11A / 11B）。</li>
+              </ul>
+            </div>
+          </details>
+        </div></li>
+        <li><div class="t-time">14:00–16:00</div><div class="t-body"><strong>搭乘虎航 IT289 返回高雄（14:55 抵小港機場）→ 出關領行李搭 Uber 回家</strong>
+          <details class="step-detail">
+            <summary>點此展開：抵達小港機場入境領行李 → 搭 Uber 返回高雄自宅（三民區）</summary>
+            <div class="step-detail-body">
+              <ul>
+                <li><strong>14:55｜降落高雄小港機場</strong> → 走自動通關（e-Gate）入境、領 2 件託運行李（注意肉類製品絕不可帶入境，檢疫超嚴！）。</li>
+                <li><strong>約 15:30｜小港機場叫 Uber 返家</strong>：直達<strong>高雄自宅（三民區）</strong>（車程約 25–35 分、約 NT$350–420），約 16:00 平安到家，八天七夜沖繩之旅圓滿結束！</li>
+              </ul>
+            </div>
+          </details>
+        </div></li>
       </ul>
     </article>
   </section>
@@ -991,12 +1382,12 @@
       <div class="card" style="border-top:4px solid var(--mint); grid-column: 1 / -1;">
         <span class="badge b-mint">那霸 6 晚 · 已全部訂房付款完成 ✅</span>
         <h3 style="margin:8px 0 4px"><a href="https://maps.google.com/?q=龍神ホテル浮島那覇" target="_blank">龍神ホテル浮島那覇（Ryujin Hotel Ukishima Naha）</a> · Booking 9.1★</h3>
-        <div class="sub-note">地址：沖縄県那覇市松尾 2-5-36（國際通 3 分、牧志公設市場 4 分、縣廳前站 8 分）｜電話：<code>+81 98-943-1818</code></div>
+        <div class="sub-note">地址：沖縄県那覇市松尾 2-5-36（國際通 30 秒、牧志公設市場 4 分、縣廳前站 12–14 分）｜超商：<a href="https://www.google.com/maps/dir/?api=1&origin=龍神ホテル浮島那覇&destination=ローソン+国際通松尾店&travelmode=walking" target="_blank">Lawson 國際通松尾店步 30 秒（24H）↗</a>，全家／7-11 步 3 分內｜電話：<code>+81 98-943-1818</code></div>
         <ul style="font-size:14px;padding-left:18px;margin-top:8px">
           <li><strong>第 1 段（2/15–18，3 晚）</strong>：已付款 ✅｜實刷 <strong>NT$8,413（¥41,165）</strong></li>
           <li><strong>第 2 段（2/19–22，3 晚）</strong>：已付款 ✅｜實刷 <strong>NT$9,644（¥47,189）</strong></li>
           <li><strong>6 晚合計信用卡實刷：NT$18,057（¥88,354）</strong>（現場另付 2% 住宿稅約 NT$360；比原候選省下超過 NT$8,000！）</li>
-          <li><strong>房型與配備（12/29 櫃檯 Kawaguchi 回信確認 ✅）</strong>：25 m² 全館禁菸標準雙人房，<strong>房內附獨立洗衣機＋瓦斯烘衣機＋陽台＋廚房（IH 爐、鍋具餐盤杯刀、中型雙門冰箱、可烤吐司微波烤箱）＋獨立浴缸＋免治馬桶</strong>；入住 15:00–22:00、退房 10:30 前。<strong>✅ 確認免費提供入住前（09:00 起）、退房後，以及 2/18–19 過夜寄放 2 件大行李於 1F 櫃檯</strong>（櫃檯人員時間 09:00–22:00，若 2/18 比 09:00 早出門須先告知或 2/17 晚先寄）。</li>
+          <li><strong>房型與配備（12/29–30 櫃檯 Kawaguchi 回信確認 ✅）</strong>：25 m² 全館禁菸標準雙人房，<strong>房內附獨立洗衣機＋瓦斯烘衣機＋陽台＋廚房（IH 爐、鍋具餐盤杯刀、中型雙門冰箱、可烤吐司微波烤箱）＋獨立浴缸＋免治馬桶</strong>；入住 15:00–22:00、退房 10:30 前。<strong>✅ 確認免費寄放行李</strong>：入住前（09:00 起）、退房後皆免費；<strong>2/18 早上提早北上時，2 件大行李直接留房內、鎖門、鑰匙投 1F 鑰匙箱即可，飯店會派員移至櫃檯代為保管至 2/19 傍晚！</strong></li>
         </ul>
       </div>
     </div>
@@ -1183,7 +1574,7 @@ Hello, we plan to stay Feb 15-18 & Feb 19-22, 2027. Could you confirm:
       <ul class="check-list">
         <li class="done"><input type="checkbox" id="t4" checked><label for="t4"><strong>[2/17 已確定 ✅]</strong> <strong>琉Qレンタサイクル 牧志店</strong>：2/17（D3）店長下村已回信確認（¥3,000/台現場付、省電續航 80 km、當天 06:00 前免費取消）；2/20（D6）待店家補回信確認</label></li>
         <li><input type="checkbox" id="t5"><label for="t5">在台灣安裝並完成註冊綁卡：<strong>HELLO CYCLING（CYCY）</strong>、<strong>DiDi Rider</strong>、<strong>GO Taxi</strong>（+886 去開頭 0 收簡訊）</label></li>
-        <li><input type="checkbox" id="t6"><label for="t6">下載 <strong>自行車NAVITIME</strong>（出發前開 1 個月付費版）；用 Ride with GPS / Komoot 匯出 D3、D6 GPX 傳到 <strong>Garmin fēnix 6X</strong> 並在台灣試騎測試</label></li>
+        <li class="done"><input type="checkbox" id="t6" checked><label for="t6"><strong>[已完成 ✅]</strong> 單車導航 <strong>Garmin fēnix 6X ＋ 手機 Velodash</strong>：<strong>D3（31.7 km）＆ D6（32.7 km）GPX 已全數匯入同步完成！</strong>（出發前記得確認 Velodash 沖繩離線圖資）</label></li>
         <li><input type="checkbox" id="t7"><label for="t7">購買 <strong>eSIM 2 張（建議兩人分買不同電信線路，如 Docomo ＋ SoftBank/au 避免北部單點斷訊）</strong>、投保 <strong>旅平險＋不便險</strong>（確認承保單車騎乘活動），並預先下載沖繩離線地圖</label></li>
         <li><input type="checkbox" id="t8"><label for="t8">填寫 <strong>Visit Japan Web</strong>（入境審查＋海關申報），將 QR Code 截圖存相簿</label></li>
       </ul>
@@ -1578,11 +1969,13 @@ Hello, we plan to stay Feb 15-18 & Feb 19-22, 2027. Could you confirm:
       ],
       color: '#38bdf8',
       points: [
-        { name: '① 琉Q 牧志店 (09:00 取車 / 還車)', pos: [26.2165, 127.6915] },
-        { name: '② 豐崎海濱公園 (10.2 km)', pos: [26.1558, 127.6518] },
-        { name: '③ 糸滿魚市場 午餐 (13.9 km)', pos: [26.1355, 127.6645] },
-        { name: '④ 瀨長島 Umikaji Terrace (21.5 km)', pos: [26.1755, 127.6416] },
-        { name: '⑤ 返回琉Q 牧志店 (約 30.3 km)', pos: [26.2165, 127.6915] }
+        { name: '① 琉Q 牧志店 (09:00 取車 / 飯店步 7 分)', pos: [26.2165, 127.6915] },
+        { name: '② 奧武山公園・護國神社 (3.8 km)', pos: [26.2028, 127.6745] },
+        { name: '③ 豐崎海濱公園 (11.4 km)', pos: [26.1558, 127.6518] },
+        { name: '④ 糸滿魚市場 午餐 (15.1 km)', pos: [26.1355, 127.6645] },
+        { name: '⑤ 瀨長島 Umikaji Terrace (22.9 km)', pos: [26.1755, 127.6416] },
+        { name: '⑥ oHacorte 小祿店 下午茶 (26.8 km)', pos: [26.1924, 127.6612] },
+        { name: '⑦ 返回琉Q 牧志店 (總計 31.7 km)', pos: [26.2165, 127.6915] }
       ]
     },
     d4: {
@@ -1719,7 +2112,7 @@ Hello, we plan to stay Feb 15-18 & Feb 19-22, 2027. Could you confirm:
       const gmapsUrl = `https://www.google.com/maps/dir/?api=1&origin=${origin}&destination=${dest}${wps ? '&waypoints=' + encodeURIComponent(wps) : ''}&travelmode=driving`;
       const isBikeDay = dayId === 'd3' || dayId === 'd6';
       const gmapsLabel = isBikeDay
-        ? `📍 Google Maps 開啟 ${dayId.toUpperCase()} 路線（僅預覽，騎車用 NAVITIME）↗`
+        ? `📍 Google Maps 開啟 ${dayId.toUpperCase()} 路線（僅預覽，騎車用 fēnix 6X / Velodash）↗`
         : `📍 Google Maps 開啟 ${dayId.toUpperCase()} 本日路線 ↗`;
       mapWrap.innerHTML = `
         <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center">
