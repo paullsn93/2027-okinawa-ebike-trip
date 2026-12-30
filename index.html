@@ -254,10 +254,13 @@
     }
     .stat {
       position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
       background: rgba(7, 25, 42, 0.34);
       border: 1px solid rgba(255, 255, 255, 0.20);
       border-radius: 16px;
-      padding: 15px 18px;
+      padding: 14px 16px;
       backdrop-filter: blur(12px);
       transition: transform 0.22s ease, border-color 0.22s ease, background 0.22s ease;
     }
@@ -269,16 +272,43 @@
     .stat .k {
       font-size: 11.5px;
       color: rgba(224, 242, 254, 0.80);
-      letter-spacing: 0.6px;
+      letter-spacing: 0.4px;
       font-weight: 600;
+      white-space: nowrap;
     }
     .stat .v {
-      font-family: "Playfair Display", "Noto Sans TC", serif;
-      font-size: 18px;
+      font-family: "Noto Sans TC", system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: 17px;
       font-weight: 800;
+      font-variant-numeric: tabular-nums lining-nums;
       margin-top: 5px;
       color: #ffffff;
-      letter-spacing: 0.3px;
+      letter-spacing: 0.2px;
+      white-space: nowrap;
+    }
+    /* 下方各大功能區塊可收合樣式 */
+    section.sec-collapsible > .sec-title {
+      cursor: pointer;
+      user-select: none;
+      padding: 13px 16px;
+      border-radius: 14px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      margin-bottom: 14px;
+      transition: border-color 0.2s ease, background 0.2s ease;
+    }
+    section.sec-collapsible > .sec-title:hover { border-color: var(--ocean); }
+    section.sec-collapsible.sec-collapsed > .sec-title { margin-bottom: 0; }
+    section.sec-collapsible.sec-collapsed > .sec-body { display: none; }
+    .sec-chevron {
+      margin-left: auto;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--ocean);
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: var(--pill-bg);
+      white-space: nowrap;
     }
 
     /* ==================== STICKY NAV ==================== */
@@ -986,8 +1016,8 @@
     <div class="stats">
       <div class="stat"><div class="k">出發日期</div><div class="v">2/15(一) – 2/22(一)</div></div>
       <div class="stat"><div class="k">最新總預算（機酒已鎖定 ✅）</div><div class="v">NT$76,886–78,066</div></div>
-      <div class="stat"><div class="k">虎航機票（已開票 ✅）</div><div class="v">IT288 / IT289</div></div>
-      <div class="stat"><div class="k">單車估值（D3 / D6）</div><div class="v">約 30.3 / 34.7 km</div></div>
+      <div class="stat"><div class="k">虎航機票 ✅</div><div class="v">IT288 / IT289</div></div>
+      <div class="stat"><div class="k">單車實測（D3 / D6）</div><div class="v">31.7 / 32.7 km</div></div>
       <div class="stat"><div class="k">2 月那霸均溫</div><div class="v">17.5°C（風大）</div></div>
     </div>
   </div>
@@ -2462,12 +2492,72 @@
       sec.querySelectorAll('.check-list input[type="checkbox"]').forEach(cb => cb.addEventListener('change', updateBar));
       updateBar();
     });
+
+    // 預設收合 D1–D8 每日行程（手機閱讀更清爽）
+    setAllDays(true);
+
+    // 下方所有功能區塊加入可收合功能，並預設「全部收合」
+    const collapsibleSections = [
+      'bike-maps', 'rain-plan', 'nav-taxi', 'money-icoca',
+      'hotels', 'budget', 'gear', 'tips', 'todo', 'spot-guides'
+    ];
+    collapsibleSections.forEach(secId => {
+      const sec = document.getElementById(secId);
+      if (!sec) return;
+      const title = sec.querySelector(':scope > .sec-title');
+      if (!title) return;
+      const body = document.createElement('div');
+      body.className = 'sec-body';
+      while (title.nextSibling) {
+        body.appendChild(title.nextSibling);
+      }
+      sec.appendChild(body);
+      sec.classList.add('sec-collapsible', 'sec-collapsed');
+
+      const chev = document.createElement('span');
+      chev.className = 'sec-chevron';
+      chev.textContent = '▸ 展開';
+      title.appendChild(chev);
+
+      const syncLabel = () => {
+        const isClosed = sec.classList.contains('sec-collapsed');
+        chev.textContent = isClosed ? '▸ 展開' : '▾ 收合';
+      };
+      title.addEventListener('click', () => {
+        sec.classList.toggle('sec-collapsed');
+        syncLabel();
+      });
+    });
+
+    // 點擊頂部導覽列跳轉時，自動展開目標行程或功能區塊
+    document.querySelectorAll('.nav-pill').forEach(link => {
+      link.addEventListener('click', () => {
+        const href = link.getAttribute('href') || '';
+        if (!href.startsWith('#')) return;
+        const targetId = href.slice(1);
+        const el = document.getElementById(targetId);
+        if (!el) return;
+        if (DAY_ENHANCE[targetId]) {
+          el.classList.remove('day-hidden', 'collapsed');
+        }
+        if (el.classList.contains('sec-collapsible')) {
+          el.classList.remove('sec-collapsed');
+          const chev = el.querySelector(':scope > .sec-title .sec-chevron');
+          if (chev) chev.textContent = '▾ 收合';
+        }
+      });
+    });
   }
 
   function setAllDays(collapse) {
     Object.keys(DAY_ENHANCE).forEach(id => {
       const el = document.getElementById(id);
       if (el) el.classList.toggle('collapsed', collapse);
+    });
+    document.querySelectorAll('section.sec-collapsible').forEach(sec => {
+      sec.classList.toggle('sec-collapsed', collapse);
+      const chev = sec.querySelector(':scope > .sec-title .sec-chevron');
+      if (chev) chev.textContent = collapse ? '▸ 展開' : '▾ 收合';
     });
   }
 
