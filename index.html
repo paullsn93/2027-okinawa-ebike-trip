@@ -1041,6 +1041,7 @@
       <a class="nav-pill" href="#bike-maps">單車租借</a>
       <a class="nav-pill" href="#rain-plan">雨天備案</a>
       <a class="nav-pill" href="#nav-taxi">導航＆叫車</a>
+      <a class="nav-pill" href="#translate">口譯翻譯</a>
       <a class="nav-pill" href="#money-icoca">現金＆刷卡</a>
       <a class="nav-pill" href="#hotels">住宿資訊</a>
       <a class="nav-pill" href="#budget">校正預算</a>
@@ -1763,6 +1764,57 @@
     </div>
   </section>
 
+  <!-- 日本旅遊即時雙向口譯攻略 -->
+  <section id="translate">
+    <h2 class="sec-title">日本旅遊即時雙向口譯攻略 <span class="tag">單支手機雙向對話 · 沖繩菜單翻譯</span></h2>
+    <div class="grid-2">
+      <div class="card">
+        <h3 style="margin:0 0 10px">🎙️ 1. 主力首選：ChatGPT / Gemini「即時語音模式」</h3>
+        <div class="alert alert-ok" style="margin-top:0">
+          <strong>最強優勢</strong>：全程<strong>免按按鈕切換語言</strong>！手機放兩人中間，你講中文它直接唸禮貌日文、對方回日文它直接唸繁中給你聽，連單車租借（椅墊／續航）、飯店寄行李都能聽懂上下文。
+        </div>
+        <ol style="font-size:14px;padding-left:20px;margin:0 0 12px">
+          <li style="margin-bottom:6px">打開手機 <strong>ChatGPT</strong>（點右下角語音波形）或 <strong>Gemini</strong>（點右下角 Live 圖示）。</li>
+          <li style="margin-bottom:6px">直接開口念下方這句啟動口令（或按按鈕複製貼上），之後雙方輪流講話即可：</li>
+        </ol>
+        <div style="background:var(--bg-soft, rgba(15,23,42,.06));border:1px dashed var(--line-dash);border-radius:12px;padding:12px 14px;font-size:13.5px;line-height:1.65;">
+          <div id="translate-prompt" style="margin-bottom:8px;">「接下來請當我的中日即時口譯員。我講中文你就直接翻成自然禮貌的日文唸出來；對方講日文你就直接翻成繁體中文唸給我聽，不要多做解釋。」</div>
+          <button type="button" class="btn btn-primary" style="padding:5px 12px;font-size:12.5px;" onclick="copyTranslatePrompt(this)">📋 一鍵複製口譯啟動口令</button>
+        </div>
+        <div class="sub-note" style="margin-top:10px">
+          • <strong>現場小訣竅</strong>：需要網路（連沖繩 eSIM 即可）；若店員講話偏快或背景較吵，把手機稍微遞靠近對方收音會更準。
+        </div>
+      </div>
+
+      <div class="card">
+        <h3 style="margin:0 0 10px">📱 2. 日文專精備援 ＆ 3. 斷網保底 ＋ 菜單神招</h3>
+        <ol style="font-size:14px;padding-left:20px;margin:0">
+          <li style="margin-bottom:10px">
+            <strong>VoiceTra（日本官方 NICT 免費無廣告）— 日文最準確認神器</strong>
+            <div class="sub-note">
+              • 日本國立研究機構專為日文口語訓練，辨識率與敬語比 Google 翻譯更準。<br/>
+              • 獨創<strong>「逆向翻譯確認」</strong>：你講完中文，翻成日文的同時會再「回翻成中文」給你看，立刻確認沒有翻歪（例如「不要蔥」絕不會誤翻成「要蔥」）。
+            </div>
+          </li>
+          <li style="margin-bottom:10px">
+            <strong>Google 翻譯「對話 → 面對面分割畫面」— 唯一斷網保底</strong>
+            <div class="sub-note">
+              • 打開 Google 翻譯 → 左下角「<strong>對話</strong>」→ 點右上角「<strong>面對面分割畫面</strong>」（雙人圖示），畫面會上下自動倒轉 180°，手機平放櫃檯免遞來遞去，點中間「<strong>自動</strong>」就能雙向輪流講。<br/>
+              • <strong>出發前必做</strong>：在 Google 翻譯先下載好<strong>「日文」離線語言包</strong>，萬一在玉泉洞鐘乳石洞或海邊沒訊號照樣能用。
+            </div>
+          </li>
+          <li>
+            <strong>加碼神招：沖繩方言菜單直接拍照問 AI</strong>
+            <div class="sub-note">
+              • 沖繩料理常出現琉球方言（如 <code>ラフテー</code> 控肉、<code>じーまーみ豆腐</code> 花生豆腐、<code>海ぶどう</code> 海葡萄），Google 鏡頭常翻成看不懂的字面意思。<br/>
+              • 直接用 <strong>ChatGPT / Gemini 拍菜單</strong>問：「<strong>幫我翻譯這張沖繩菜單，順便推薦 2 道不踩雷的招牌菜</strong>」，3 秒看懂不踩雷。
+            </div>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
   <!-- 飯店改選 -->
   <section id="hotels">
     <h2 class="sec-title">住宿更新（全面替換無人公寓） <span class="tag">免費寄行李＋近牧志站</span></h2>
@@ -2202,6 +2254,19 @@
     navigator.clipboard.writeText(txt).then(() => alert('已複製日／英文飯店確認信！'));
   }
 
+  function copyTranslatePrompt(btn) {
+    const el = document.getElementById('translate-prompt');
+    if (!el) return;
+    const txt = el.innerText.replace(/^「|」$/g, '');
+    navigator.clipboard.writeText(txt).then(() => {
+      if (btn) {
+        const orig = btn.textContent;
+        btn.textContent = '✅ 已複製！打開 ChatGPT / Gemini 即可使用';
+        setTimeout(() => { btn.textContent = orig; }, 2200);
+      }
+    });
+  }
+
   function filterSpots(group, btn) {
     document.querySelectorAll('.spot-tab').forEach(b => b.classList.remove('active'));
     if (btn) btn.classList.add('active');
@@ -2501,7 +2566,7 @@
 
     // 下方所有功能區塊加入可收合功能，並預設「全部收合」
     const collapsibleSections = [
-      'bike-maps', 'rain-plan', 'nav-taxi', 'money-icoca',
+      'bike-maps', 'rain-plan', 'nav-taxi', 'translate', 'money-icoca',
       'hotels', 'budget', 'gear', 'tips', 'todo', 'spot-guides'
     ];
     collapsibleSections.forEach(secId => {
